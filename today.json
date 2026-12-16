@@ -60,8 +60,8 @@
       ]
     },
     {
-      "at": "2026-12-16T12:00:00Z",
-      "status": "not_started",
+      "at": "2026-12-16T12:09:35Z",
+      "status": "running",
       "bo": 3,
       "event": "DraculaN",
       "stream": "https://www.twitch.tv/krl_stream",
@@ -135,8 +135,8 @@
       ]
     },
     {
-      "at": "2026-12-16T12:00:00Z",
-      "status": "not_started",
+      "at": "2026-12-16T12:17:17Z",
+      "status": "running",
       "bo": 3,
       "event": "DraculaN",
       "stream": "https://www.twitch.tv/nightkkid",
@@ -656,7 +656,7 @@
     },
     {
       "at": "2026-12-16T12:03:04Z",
-      "status": "running",
+      "status": "finished",
       "bo": 1,
       "event": "Roman Imperium Cup",
       "stream": "https://kick.com/gardemi",
@@ -665,7 +665,7 @@
           "name": "REVENIX",
           "rank": 293,
           "logo": null,
-          "score": 0,
+          "score": 1,
           "ua": [
             "f0rtuna",
             "petroWUR",
@@ -737,7 +737,7 @@
     },
     {
       "at": "2026-12-16T09:09:23Z",
-      "status": "running",
+      "status": "finished",
       "bo": 3,
       "event": "United21",
       "stream": "https://kick.com/united21_en",
@@ -746,7 +746,7 @@
           "name": "XPANDA",
           "rank": null,
           "logo": null,
-          "score": 1,
+          "score": 2,
           "ua": []
         },
         {
