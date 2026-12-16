@@ -164,8 +164,8 @@
       ]
     },
     {
-      "at": "2026-12-16T12:00:00Z",
-      "status": "not_started",
+      "at": "2026-12-16T12:01:42Z",
+      "status": "running",
       "bo": 3,
       "event": "DraculaN",
       "stream": "https://www.twitch.tv/streamcast_cs_2",
@@ -312,8 +312,8 @@
       ]
     },
     {
-      "at": "2026-12-16T11:45:00Z",
-      "status": "not_started",
+      "at": "2026-12-16T12:04:15Z",
+      "status": "running",
       "bo": 1,
       "event": "Roman Imperium Cup",
       "stream": "https://www.twitch.tv/lzrcats",
@@ -340,7 +340,7 @@
       ]
     },
     {
-      "at": "2026-12-16T12:15:00Z",
+      "at": "2026-12-16T12:45:00Z",
       "status": "not_started",
       "bo": 1,
       "event": "Roman Imperium Cup",
@@ -368,7 +368,7 @@
       ]
     },
     {
-      "at": "2026-12-16T13:30:00Z",
+      "at": "2026-12-16T14:00:00Z",
       "status": "not_started",
       "bo": 1,
       "event": "Roman Imperium Cup",
@@ -396,7 +396,7 @@
       ]
     },
     {
-      "at": "2026-12-16T14:45:00Z",
+      "at": "2026-12-16T15:15:00Z",
       "status": "not_started",
       "bo": 1,
       "event": "Roman Imperium Cup",
@@ -459,8 +459,8 @@
       ]
     },
     {
-      "at": "2026-12-16T11:30:00Z",
-      "status": "not_started",
+      "at": "2026-12-16T12:03:09Z",
+      "status": "running",
       "bo": 1,
       "event": "Roman Imperium Cup",
       "stream": "https://www.twitch.tv/roman",
@@ -488,7 +488,7 @@
       ]
     },
     {
-      "at": "2026-12-16T12:15:00Z",
+      "at": "2026-12-16T12:45:00Z",
       "status": "not_started",
       "bo": 1,
       "event": "Roman Imperium Cup",
@@ -517,7 +517,7 @@
       ]
     },
     {
-      "at": "2026-12-16T13:15:00Z",
+      "at": "2026-12-16T13:45:00Z",
       "status": "not_started",
       "bo": 1,
       "event": "Roman Imperium Cup",
@@ -551,7 +551,7 @@
       ]
     },
     {
-      "at": "2026-12-16T14:45:00Z",
+      "at": "2026-12-16T15:15:00Z",
       "status": "not_started",
       "bo": 1,
       "event": "Roman Imperium Cup",
@@ -655,8 +655,8 @@
       ]
     },
     {
-      "at": "2026-12-16T11:30:00Z",
-      "status": "not_started",
+      "at": "2026-12-16T12:03:04Z",
+      "status": "running",
       "bo": 1,
       "event": "Roman Imperium Cup",
       "stream": "https://kick.com/gardemi",
@@ -683,7 +683,7 @@
       ]
     },
     {
-      "at": "2026-12-16T12:15:00Z",
+      "at": "2026-12-16T12:45:00Z",
       "status": "not_started",
       "bo": 1,
       "event": "Roman Imperium Cup",
@@ -746,7 +746,7 @@
           "name": "XPANDA",
           "rank": null,
           "logo": null,
-          "score": 0,
+          "score": 1,
           "ua": []
         },
         {
