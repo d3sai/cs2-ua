@@ -143,9 +143,10 @@ function card(m, l) {
   const meta = el('div', 'meta')
   meta.append(el('span', null, [m.event, m.bo && `BO${m.bo}`].filter(Boolean).join(' · ')))
   if (/^https?:\/\//.test(m.stream ?? '')) {
-    const a = el('a', null, 'Дивитися')
+    const lang = m.streamLang ? (m.streamLang === 'uk' ? 'UA' : m.streamLang.toUpperCase()) : ''
+    const a = el('a', null, lang ? `Дивитися · ${lang}` : 'Дивитися')
     Object.assign(a, { href: m.stream, target: '_blank', rel: 'noopener' })
-    a.setAttribute('aria-label', `Дивитися трансляцію: ${m.teams.map(t => t.name).join(' проти ')}`)
+    a.setAttribute('aria-label', `Дивитися трансляцію${lang ? ` (${lang})` : ''}: ${m.teams.map(t => t.name).join(' проти ')}`)
     meta.append(a)
   }
   li.append(meta)

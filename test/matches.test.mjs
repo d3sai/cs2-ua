@@ -65,6 +65,13 @@ test('results: finished UA matches of the last 7 Kyiv days, newest first, with s
   ])
 })
 
+test('stream: Ukrainian first (official preferred), then English', () => {
+  const ms = run('today').matches
+  const of = name => ms.find(m => m.teams[0].name === name)
+  assert.deepEqual([of('fnatic').stream, of('fnatic').streamLang], ['https://twitch.tv/maincast', 'uk'])
+  assert.deepEqual([of('B8').stream, of('B8').streamLang], ['https://kick.com/en', 'en'])
+})
+
 test('team fields: rank from latest VRS file, UA players of the active five', () => {
   const [fnatic, metiz] = run('today').matches.find(m => m.teams[0].name === 'fnatic').teams
   assert.deepEqual(fnatic, { name: 'fnatic', rank: 22, logo: null, score: null, ua: ['fEAR', 'jambo', 'cairne', 'jackasmo', 'mazay'] })

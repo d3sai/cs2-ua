@@ -23,16 +23,23 @@ const TEAMS = {
 }
 
 let mid = 0
-const m = (a, b, begin_at, status = 'not_started', score = []) => ({
+const m = (a, b, begin_at, status = 'not_started', score = [], streams = [{ main: true, language: 'en', raw_url: 'https://twitch.tv/x' }]) => ({
   id: ++mid, begin_at, status, number_of_games: 3, league: { name: 'L' },
   results: score.map((s, i) => ({ team_id: [a, b][i], score: s })),
-  streams_list: [{ main: true, raw_url: 'https://twitch.tv/x' }],
+  streams_list: streams,
   opponents: [a, b].map(id => ({ opponent: { id, name: TEAMS[id].name, image_url: null } })),
 })
 const SCENARIOS = {
   today: [
-    m(3, 2, '2026-12-16T14:00:00Z'),
-    m(4, 1, '2026-12-16T15:30:00Z'),
+    m(3, 2, '2026-12-16T14:00:00Z', 'not_started', [], [
+      { main: true, official: true, language: 'en', raw_url: 'https://twitch.tv/esl' },
+      { main: false, official: false, language: 'uk', raw_url: 'https://twitch.tv/ua_fan' },
+      { main: false, official: true, language: 'uk', raw_url: 'https://twitch.tv/maincast' },
+    ]),
+    m(4, 1, '2026-12-16T15:30:00Z', 'not_started', [], [
+      { main: true, official: true, language: 'ru', raw_url: 'https://twitch.tv/ru' },
+      { main: false, official: false, language: 'en', raw_url: 'https://kick.com/en' },
+    ]),
     m(9, 10, '2026-12-16T21:30:00Z'),
     m(7, 8, '2026-12-16T12:00:00Z'),
     m(5, 6, '2026-12-16T13:00:00Z'),

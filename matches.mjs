@@ -62,6 +62,10 @@ for (let i = 0; i < ids.length; i += 100) {
   }
 }
 
+const pickStream = (list = []) => ['uk', 'en']
+  .map(lang => list.filter(s => s.language === lang).sort((a, b) => !!b.official - !!a.official)[0])
+  .find(Boolean) ?? list.find(s => s.main) ?? list[0]
+
 const withUa = list => list
   .filter(m => m.opponents.some(o => {
     const t = teams.get(o.opponent.id)
@@ -72,7 +76,8 @@ const withUa = list => list
     status: m.status,
     bo: m.number_of_games,
     event: m.league?.name ?? null,
-    stream: (m.streams_list?.find(s => s.main) ?? m.streams_list?.[0])?.raw_url ?? null,
+    stream: pickStream(m.streams_list)?.raw_url ?? null,
+    streamLang: pickStream(m.streams_list)?.language ?? null,
     teams: m.opponents
       .map(o => ({
         name: o.opponent.name,
