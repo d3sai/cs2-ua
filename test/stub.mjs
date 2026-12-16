@@ -17,6 +17,8 @@ const TEAMS = {
   8: { name: 'Rebels', players: ['r1', 'r2', 'r3', 'r4', 'r5'].map(n => p(n, 'CZ')) },
   9: { name: 'Monte', players: [p('sdy', 'UA'), p('st0m4k', 'UA'), p('br0', 'DK'), p('CYPHER', 'GB'), p('mantuu', 'PL')] },
   10: { name: 'Infinite', players: ['i1', 'i2', 'i3', 'i4', 'i5'].map(n => p(n, 'BR')) },
+  12: { name: 'Edge50', players: ['x1', 'x2', 'x3', 'x4', 'x5'].map(n => p(n, 'UA')) },
+  13: { name: 'Edge51', players: ['y1', 'y2', 'y3', 'y4', 'y5'].map(n => p(n, 'UA')) },
   11: { name: 'Exes', players: [...['e1', 'e2', 'e3', 'e4', 'e5'].map(n => p(n, 'FR')), p('olduaguy', 'UA', false)] },
 }
 
@@ -39,11 +41,15 @@ const SCENARIOS = {
     m(2, 1, '2026-12-16T16:00:00Z', 'canceled'),
     m(9, 6, '2026-12-16T11:00:00Z'),
     m(9, 8, '2026-12-16T14:00:00Z'),
+    m(12, 13, '2026-12-16T15:30:00Z'),
+    m(5, 13, '2026-12-16T16:30:00Z'),
+    m(2, 4, '2026-12-16T07:00:00Z', 'finished', [2, 0]),
     m(1, 4, '2026-12-15T20:00:00Z', 'finished', [2, 1]),
     m(10, 9, '2026-12-16T08:00:00Z', 'finished', [2, 0]),
     m(3, 2, '2026-12-09T08:00:00Z', 'finished', [0, 2]),
     m(1, 3, '2026-12-08T12:00:00Z', 'finished', [2, 0]),
     m(5, 6, '2026-12-14T12:00:00Z', 'finished', [2, 0]),
+    m(9, 10, '2026-12-12T12:00:00Z', 'finished', [1, 2]),
   ],
   nearest: [
     m(5, 6, '2026-12-16T13:00:00Z'),

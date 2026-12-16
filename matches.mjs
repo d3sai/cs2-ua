@@ -2,6 +2,7 @@
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
 
 const TZ = 'Europe/Kyiv'
+const TOP = 50
 const day = d => new Date(d).toLocaleDateString('sv', { timeZone: TZ })
 const norm = s => s.trim().toLowerCase()
 
@@ -39,7 +40,7 @@ const raw = await get('/csgo/matches', {
   sort: 'begin_at',
 })
 const upcoming = raw.filter(m => m.begin_at
-  && !['canceled', 'postponed'].includes(m.status)
+  && !['canceled', 'postponed', 'finished'].includes(m.status)
   && day(m.begin_at) >= day(now))
 const weekAgo = day(+now - 7 * 864e5)
 const past = raw.filter(m => m.begin_at && m.status === 'finished'
@@ -62,7 +63,10 @@ for (let i = 0; i < ids.length; i += 100) {
 }
 
 const withUa = list => list
-  .filter(m => m.opponents.some(o => teams.get(o.opponent.id)?.ua.length))
+  .filter(m => m.opponents.some(o => {
+    const t = teams.get(o.opponent.id)
+    return t?.ua.length && t.rank && t.rank <= TOP
+  }))
   .map(m => ({
     at: m.begin_at,
     status: m.status,

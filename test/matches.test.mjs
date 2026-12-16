@@ -30,7 +30,9 @@ function run(scenario, file = 'today.json') {
     [69, 'Rebels', 'r1, r2, r3, r4, r5'],
     [70, 'Hype Tech', 'b1, b2, b3, b4, b5'],
     [81, 'Infinite', 'i1, i2, i3, i4, i5'],
-    [311, 'BIG Academy', 'aZe, doni, Hrdina, prosus, w1dow'],
+    [45, 'BIG Academy', 'aZe, doni, Hrdina, prosus, w1dow'],
+    [50, 'Edge50', 'x1, x2, x3, x4, x5'],
+    [51, 'Edge51', 'y1, y2, y3, y4, y5'],
   ]))
   execFileSync(process.execPath, ['--import', stub, script, dir], {
     cwd: dir,
@@ -42,19 +44,15 @@ function run(scenario, file = 'today.json') {
 
 const names = j => j.matches.map(m => m.teams.map(t => t.name).join(' vs '))
 
-test('today in Kyiv: UA five only, sorted by start time, then best VRS rank', () => {
+test('today in Kyiv: UA five in VRS top 50 only, not finished, by start time then rank', () => {
   const j = run('today')
   assert.equal(j.day, '2026-12-16')
   assert.deepEqual(names(j), [
-    'Infinite vs Monte',
-    'Monte vs Foo',
-    'Rebels vs BIG Academy',
+    'BIG Academy vs Rebels',
     'fnatic vs Metizport',
-    'Rebels vs Monte',
     'B8 vs Hype Tech',
-    'Infinite vs Monte',
+    'Edge50 vs Edge51',
   ])
-  assert.equal(j.matches[0].status, 'finished')
 })
 
 test('results: finished UA matches of the last 7 Kyiv days, newest first, with scores', () => {
@@ -76,7 +74,7 @@ test('team fields: rank from latest VRS file, UA players of the active five', ()
 
 test('five active players count even when a nick differs from VRS', () => {
   const big = run('today').matches.find(m => m.teams.some(t => t.name === 'BIG Academy'))
-  assert.deepEqual(big.teams.find(t => t.name === 'BIG Academy'), { name: 'BIG Academy', rank: 311, logo: null, score: null, ua: ['D0nii'] })
+  assert.deepEqual(big.teams.find(t => t.name === 'BIG Academy'), { name: 'BIG Academy', rank: 45, logo: null, score: null, ua: ['D0nii'] })
 })
 
 test('falls back to the nearest day that has matches', () => {
