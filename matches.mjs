@@ -90,14 +90,15 @@ const withUa = list => list
   }))
 let matches = withUa(upcoming)
 
-// Today's matches, or the nearest day that has any.
+// Today's matches, or the nearest day that has any, plus the next 2 days.
 const target = matches.map(m => day(m.at)).sort()[0] ?? null
+const until = target && day(Date.parse(`${target}T12:00:00Z`) + 2 * 864e5)
 const best = m => m.teams[0]?.rank ?? 1e9
-matches = matches.filter(m => day(m.at) === target)
+matches = matches.filter(m => day(m.at) >= target && day(m.at) <= until)
   .sort((a, b) => a.at.localeCompare(b.at) || best(a) - best(b))
 
-writeFileSync('today.json', JSON.stringify({ day: target, matches }, null, 2) + '\n')
-console.log(`${target}: ${matches.length} matches`)
+writeFileSync('today.json', JSON.stringify({ day: target, to: until, matches }, null, 2) + '\n')
+console.log(`${target}..${until}: ${matches.length} matches`)
 
 const results = withUa(past).sort((a, b) => b.at.localeCompare(a.at))
 writeFileSync('results.json', JSON.stringify({ from: weekAgo, to: day(+now - 864e5), matches: results }, null, 2) + '\n')

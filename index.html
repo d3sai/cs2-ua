@@ -12,12 +12,12 @@
 <style>
 :root {
   --bg: #f6f7f9; --card: #fff; --fg: #111827; --muted: #4b5563; --border: #e5e7eb;
-  --accent: #0057b7; --on-accent: #fff; --yellow: #ffd500; --live: #dc2626; --chip: #eef2f7;
+  --accent: #0057b7; --yellow: #ffd500; --live: #dc2626; --chip: #eef2f7;
   --radius: 12px;
 }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #0b0f17; --card: #141a24; --fg: #f3f4f6; --muted: #a3acb9; --border: #263041;
-    --accent: #6aa8ff; --on-accent: #0b0f17; --chip: #1c2431; }
+    --accent: #6aa8ff; --chip: #1c2431; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg);
@@ -27,10 +27,10 @@ header { margin-bottom: 20px; }
 h1 { margin: 0; font-size: 1.75rem; line-height: 1.2; display: flex; align-items: center; gap: 10px; }
 .brand { width: 36px; height: 36px; flex: none; }
 #day { margin: 6px 0 0; color: var(--muted); }
-.tabs { display: flex; gap: 8px; margin-top: 14px; }
-.tabs a { min-height: 44px; display: inline-flex; align-items: center; padding: 0 14px; border-radius: 999px;
-  color: var(--muted); text-decoration: none; font-weight: 600; background: var(--chip); }
-.tabs a[aria-current="page"] { background: var(--accent); color: var(--on-accent); }
+.head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+#nav { min-height: 44px; display: inline-flex; align-items: center; padding: 0 4px; flex: none;
+  color: var(--muted); font-size: .875rem; font-weight: 600; text-decoration: none; }
+#nav:hover { color: var(--accent); text-decoration: underline; }
 .dayhead { margin: 12px 0 0; font-size: 1rem; color: var(--muted); font-weight: 600; }
 .dayhead:first-child { margin-top: 0; }
 .score.win { color: var(--accent); }
@@ -62,15 +62,14 @@ footer a { color: inherit; }
 <body>
 <main>
   <header>
-    <h1><img class="brand" src="icon.svg" alt="" width="36" height="36">Українці в CS2</h1>
+    <div class="head">
+      <h1><img class="brand" src="icon.svg" alt="" width="36" height="36">Українці в CS2</h1>
+      <a id="nav" href="#results">Архів</a>
+    </div>
     <p id="day">Завантаження…</p>
-    <nav class="tabs" aria-label="Розділи">
-      <a href="#" data-view="today">Сьогодні</a>
-      <a href="#results" data-view="results">Результати тижня</a>
-    </nav>
   </header>
   <ol id="list" aria-live="polite"></ol>
-  <footer>Sovera · Розклад: PandaScore, live: Cito API (затримка ~1 хв), рейтинг: Valve Regional Standings. <a href="today.json">JSON</a> · <a href="results.json">Результати JSON</a></footer>
+  <footer>Sovera · Розклад: PandaScore, live: Cito API (затримка ~1 хв), рейтинг: Valve Regional Standings. <a href="today.json">JSON</a> · <a href="results.json">Архів JSON</a></footer>
 </main>
 <script type="module">
 import { isDue, attachLive } from './live.mjs'
@@ -105,26 +104,35 @@ function team(t, score, win) {
 const dateText = (day, opts = { weekday: 'long', day: 'numeric', month: 'long' }) =>
   new Date(`${day}T12:00:00Z`).toLocaleDateString('uk', { timeZone: TZ, ...opts })
 
-function renderToday({ day, matches }, live) {
-  const today = kyivDay(new Date())
-  document.getElementById('day').textContent = !day ? 'Найближчим часом матчів немає'
-    : day === today ? `Сьогодні, ${dateText(day)}` : `Найближчі матчі: ${dateText(day)}`
-  document.getElementById('list').replaceChildren(...matches.map(m => card(m, live.get(m))))
+const short = { day: 'numeric', month: 'long' }
+const shift = n => kyivDay(new Date(Date.now() + n * 864e5))
+const dayLabel = d => {
+  const rel = { [shift(0)]: 'Сьогодні', [shift(1)]: 'Завтра', [shift(-1)]: 'Вчора' }[d]
+  return rel ? `${rel}, ${dateText(d)}` : dateText(d)
 }
 
-function renderResults({ from, to, matches }) {
-  const short = { day: 'numeric', month: 'long' }
-  document.getElementById('day').textContent = matches.length
-    ? `Результати за ${dateText(from, short)} – ${dateText(to, short)}` : 'За минулий тиждень матчів немає'
+function grouped(matches, live = new Map()) {
   const items = []
   let last
   for (const m of matches) {
     const d = kyivDay(new Date(m.at))
-    if (d !== last) items.push(el('li', 'dayhead', dateText(d)))
+    if (d !== last) items.push(el('li', 'dayhead', dayLabel(d)))
     last = d
-    items.push(card(m))
+    items.push(card(m, live.get(m)))
   }
-  document.getElementById('list').replaceChildren(...items)
+  return items
+}
+
+function renderToday({ day, to, matches }, live) {
+  document.getElementById('day').textContent = !day ? 'Найближчим часом матчів немає'
+    : `Матчі ${dateText(day, short)} – ${dateText(to ?? day, short)}`
+  document.getElementById('list').replaceChildren(...grouped(matches, live))
+}
+
+function renderResults({ from, to, matches }) {
+  document.getElementById('day').textContent = matches.length
+    ? `Архів: ${dateText(from, short)} – ${dateText(to, short)}` : 'За минулий тиждень матчів немає'
+  document.getElementById('list').replaceChildren(...grouped(matches))
 }
 
 function card(m, l) {
@@ -167,10 +175,9 @@ let shown
 async function tick() {
   if (document.hidden) return
   const view = location.hash === '#results' ? 'results' : 'today'
-  for (const a of document.querySelectorAll('.tabs a')) {
-    if (a.dataset.view === view) a.setAttribute('aria-current', 'page')
-    else a.removeAttribute('aria-current')
-  }
+  const nav = document.getElementById('nav')
+  nav.textContent = view === 'results' ? '← Матчі' : 'Архів'
+  nav.href = view === 'results' ? '#' : '#results'
   try {
     const r = await fetch(`${view}.json`, { cache: 'no-cache' })
     if (!r.ok) throw new Error(r.status)

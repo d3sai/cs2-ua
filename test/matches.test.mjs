@@ -44,14 +44,17 @@ function run(scenario, file = 'today.json') {
 
 const names = j => j.matches.map(m => m.teams.map(t => t.name).join(' vs '))
 
-test('today in Kyiv: UA five in VRS top 50 only, not finished, by start time then rank', () => {
+test('today and next 2 Kyiv days: UA five in VRS top 50, not finished, by start time then rank', () => {
   const j = run('today')
   assert.equal(j.day, '2026-12-16')
+  assert.equal(j.to, '2026-12-18')
   assert.deepEqual(names(j), [
     'BIG Academy vs Rebels',
     'fnatic vs Metizport',
     'B8 vs Hype Tech',
     'Edge50 vs Edge51',
+    'fnatic vs B8',
+    'fnatic vs Metizport',
   ])
 })
 
@@ -87,9 +90,10 @@ test('five active players count even when a nick differs from VRS', () => {
 test('falls back to the nearest day that has matches', () => {
   const j = run('nearest')
   assert.equal(j.day, '2026-12-18')
-  assert.deepEqual(names(j), ['B8 vs Hype Tech'])
+  assert.equal(j.to, '2026-12-20')
+  assert.deepEqual(names(j), ['B8 vs Hype Tech', 'B8 vs Hype Tech'])
 })
 
 test('no UA matches: day is null', () => {
-  assert.deepEqual(run('none'), { day: null, matches: [] })
+  assert.deepEqual(run('none'), { day: null, to: null, matches: [] })
 })
