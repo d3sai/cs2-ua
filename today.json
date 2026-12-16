@@ -6,7 +6,8 @@
       "status": "running",
       "bo": 3,
       "event": "DraculaN",
-      "stream": "https://www.twitch.tv/nightkkid",
+      "stream": "https://www.twitch.tv/streamcast_cs",
+      "streamLang": "uk",
       "teams": [
         {
           "name": "Inner Circle Esports",
@@ -35,7 +36,8 @@
       "status": "not_started",
       "bo": 3,
       "event": "ESL Challenger League",
-      "stream": "https://www.twitch.tv/watchfulTVc",
+      "stream": "https://www.twitch.tv/vanfantv",
+      "streamLang": "en",
       "teams": [
         {
           "name": "fnatic",
@@ -65,6 +67,7 @@
       "bo": 3,
       "event": "ESL Challenger League",
       "stream": "https://kick.com/eslcs",
+      "streamLang": "en",
       "teams": [
         {
           "name": "magic",
@@ -90,6 +93,7 @@
       "bo": 3,
       "event": "DraculaN",
       "stream": "https://kick.com/draculancs",
+      "streamLang": "en",
       "teams": [
         {
           "name": "B8",
@@ -119,6 +123,7 @@
       "bo": 3,
       "event": "DraculaN",
       "stream": "https://kick.com/draculancs",
+      "streamLang": "en",
       "teams": [
         {
           "name": "Eternal Fire",

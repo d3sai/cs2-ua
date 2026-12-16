@@ -8,6 +8,7 @@
       "bo": 3,
       "event": "ESL Challenger League",
       "stream": "https://kick.com/dutchboycasts",
+      "streamLang": "en",
       "teams": [
         {
           "name": "fnatic",
@@ -37,6 +38,7 @@
       "bo": 3,
       "event": "ESL Challenger League",
       "stream": "https://kick.com/eslcs",
+      "streamLang": "en",
       "teams": [
         {
           "name": "magic",
@@ -68,6 +70,7 @@
       "bo": 3,
       "event": "ESL Challenger League",
       "stream": "https://www.twitch.tv/breezbros",
+      "streamLang": "ru",
       "teams": [
         {
           "name": "magic",
@@ -93,6 +96,7 @@
       "bo": 3,
       "event": "ESL Challenger League",
       "stream": "https://www.twitch.tv/eslcs",
+      "streamLang": "en",
       "teams": [
         {
           "name": "fnatic",
@@ -122,6 +126,7 @@
       "bo": 5,
       "event": "PGL Major",
       "stream": "https://www.twitch.tv/PGL",
+      "streamLang": "en",
       "teams": [
         {
           "name": "FURIA",
@@ -148,6 +153,7 @@
       "bo": 3,
       "event": "PGL Major",
       "stream": "https://www.twitch.tv/PGL",
+      "streamLang": "en",
       "teams": [
         {
           "name": "G2",
@@ -172,7 +178,8 @@
       "status": "finished",
       "bo": 3,
       "event": "PGL Major",
-      "stream": "https://www.twitch.tv/PGL",
+      "stream": "https://www.youtube.com/watch?v=8_xpC1y_SWQ",
+      "streamLang": "uk",
       "teams": [
         {
           "name": "Natus Vincere",
@@ -200,7 +207,8 @@
       "status": "finished",
       "bo": 3,
       "event": "PGL Major",
-      "stream": "https://www.twitch.tv/PGL",
+      "stream": "https://www.youtube.com/watch?v=ZLq-nJe-rvM",
+      "streamLang": "uk",
       "teams": [
         {
           "name": "FURIA",
@@ -225,7 +233,8 @@
       "status": "finished",
       "bo": 3,
       "event": "PGL Major",
-      "stream": "https://www.twitch.tv/PGL",
+      "stream": "https://www.twitch.tv/CS2_maincast",
+      "streamLang": "uk",
       "teams": [
         {
           "name": "Natus Vincere",
@@ -253,7 +262,8 @@
       "status": "finished",
       "bo": 3,
       "event": "PGL Major",
-      "stream": "https://www.twitch.tv/PGL",
+      "stream": "https://www.twitch.tv/CS2_maincast",
+      "streamLang": "uk",
       "teams": [
         {
           "name": "G2",
@@ -279,6 +289,7 @@
       "bo": 3,
       "event": "ESL Challenger League",
       "stream": "https://www.twitch.tv/eslcs",
+      "streamLang": "en",
       "teams": [
         {
           "name": "magic",
@@ -304,6 +315,7 @@
       "bo": 3,
       "event": "ESL Challenger League",
       "stream": "https://www.twitch.tv/vanfantv",
+      "streamLang": "en",
       "teams": [
         {
           "name": "magic",
