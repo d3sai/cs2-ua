@@ -85,7 +85,7 @@ let matches = withUa(upcoming)
 const target = matches.map(m => day(m.at)).sort()[0] ?? null
 const best = m => m.teams[0]?.rank ?? 1e9
 matches = matches.filter(m => day(m.at) === target)
-  .sort((a, b) => best(a) - best(b) || a.at.localeCompare(b.at))
+  .sort((a, b) => a.at.localeCompare(b.at) || best(a) - best(b))
 
 writeFileSync('today.json', JSON.stringify({ day: target, matches }, null, 2) + '\n')
 console.log(`${target}: ${matches.length} matches`)

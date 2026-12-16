@@ -42,18 +42,19 @@ function run(scenario, file = 'today.json') {
 
 const names = j => j.matches.map(m => m.teams.map(t => t.name).join(' vs '))
 
-test('today in Kyiv: UA five only, sorted by best VRS rank, unranked last', () => {
+test('today in Kyiv: UA five only, sorted by start time, then best VRS rank', () => {
   const j = run('today')
   assert.equal(j.day, '2026-12-16')
   assert.deepEqual(names(j), [
-    'fnatic vs Metizport',
-    'B8 vs Hype Tech',
-    'Rebels vs BIG Academy',
-    'Infinite vs Monte',
     'Infinite vs Monte',
     'Monte vs Foo',
+    'Rebels vs BIG Academy',
+    'fnatic vs Metizport',
+    'Rebels vs Monte',
+    'B8 vs Hype Tech',
+    'Infinite vs Monte',
   ])
-  assert.equal(j.matches[3].status, 'finished')
+  assert.equal(j.matches[0].status, 'finished')
 })
 
 test('results: finished UA matches of the last 7 Kyiv days, newest first, with scores', () => {
@@ -67,7 +68,7 @@ test('results: finished UA matches of the last 7 Kyiv days, newest first, with s
 })
 
 test('team fields: rank from latest VRS file, UA players of the active five', () => {
-  const [fnatic, metiz] = run('today').matches[0].teams
+  const [fnatic, metiz] = run('today').matches.find(m => m.teams[0].name === 'fnatic').teams
   assert.deepEqual(fnatic, { name: 'fnatic', rank: 22, logo: null, score: null, ua: ['fEAR', 'jambo', 'cairne', 'jackasmo', 'mazay'] })
   assert.deepEqual(metiz.ua, [])
   assert.equal(metiz.rank, 55)
