@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Sovera · CS2</title>
+<title>Українці в CS2</title>
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#000000">
@@ -63,7 +63,7 @@ footer a { color: inherit; }
 <main>
   <header>
     <div class="head">
-      <h1><img class="brand" src="icon.svg" alt="" width="36" height="36">Українці в CS2</h1>
+      <h1><img class="brand" src="icon.svg" alt="" width="36" height="36">Sovera · CS2</h1>
       <a id="nav" href="#results">Архів</a>
     </div>
     <p id="day">Завантаження…</p>
@@ -142,7 +142,8 @@ function card(m, l) {
   time.dateTime = m.at
   top.append(time)
   if (l) {
-    if (l.map) top.append(el('span', 'map', `${mapName(l.map)} ${l.round[0] ?? 0}:${l.round[1] ?? 0}`))
+    const rounds = l.round[0] != null && l.round[1] != null ? ` ${l.round[0]}:${l.round[1]}` : ''
+    if (l.map) top.append(el('span', 'map', `${mapName(l.map)}${rounds}`))
     top.append(el('span', 'status live', 'Наживо'))
   } else if (m.status === 'finished') top.append(el('span', 'status', STATUS.finished))
   const done = !l && m.status === 'finished'
