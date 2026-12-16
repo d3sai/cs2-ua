@@ -3,7 +3,7 @@
   "to": "2026-12-18",
   "matches": [
     {
-      "at": "2026-12-16T12:17:17Z",
+      "at": "2026-12-16T19:00:45Z",
       "status": "running",
       "bo": 3,
       "event": "DraculaN",
@@ -24,72 +24,18 @@
           ]
         },
         {
-          "name": "ILLYRIANS",
-          "rank": 123,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/130980/illyrians_2023_allmode.png",
-          "score": 0,
-          "ua": []
-        }
-      ]
-    },
-    {
-      "at": "2026-12-16T14:00:00Z",
-      "status": "not_started",
-      "bo": 3,
-      "event": "ESL Challenger League",
-      "stream": "https://www.twitch.tv/vanfantv",
-      "streamLang": "en",
-      "teams": [
-        {
-          "name": "fnatic",
-          "rank": 22,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
-          "score": 0,
+          "name": "PURE",
+          "rank": 72,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138419/750px_pure_allmode.png",
+          "score": 1,
           "ua": [
-            "fear",
-            "Jambo",
-            "jackasmo",
-            "cairne",
-            "mazay"
+            "Polbandana"
           ]
-        },
-        {
-          "name": "Metizport",
-          "rank": 55,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/129440/900px_metizport_2025_allmode.png",
-          "score": 0,
-          "ua": []
         }
       ]
     },
     {
-      "at": "2026-12-16T14:00:00Z",
-      "status": "not_started",
-      "bo": 3,
-      "event": "ESL Challenger League",
-      "stream": "https://kick.com/eslcs",
-      "streamLang": "en",
-      "teams": [
-        {
-          "name": "magic",
-          "rank": 32,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png",
-          "score": 0,
-          "ua": [
-            "sFade8"
-          ]
-        },
-        {
-          "name": "Team Nemesis",
-          "rank": 46,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/137289/190px_team_nem_darkmode.png",
-          "score": 0,
-          "ua": []
-        }
-      ]
-    },
-    {
-      "at": "2026-12-16T15:30:00Z",
+      "at": "2026-12-17T12:00:00Z",
       "status": "not_started",
       "bo": 3,
       "event": "DraculaN",
@@ -110,16 +56,19 @@
           ]
         },
         {
-          "name": "Hype Tech",
-          "rank": 70,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/139603/600px_hype_tech_lightmode.png",
+          "name": "Monte",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/131441/633px_monte_2022_allmode.png",
           "score": 0,
-          "ua": []
+          "ua": [
+            "sdy",
+            "st0m4k"
+          ]
         }
       ]
     },
     {
-      "at": "2026-12-16T15:30:00Z",
+      "at": "2026-12-17T12:00:00Z",
       "status": "not_started",
       "bo": 3,
       "event": "DraculaN",
@@ -136,11 +85,43 @@
           ]
         },
         {
-          "name": "STATE",
-          "rank": 75,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/137861/600px_wopa_esport_2026_lightmode.png",
+          "name": "Envy",
+          "rank": 37,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3222/600px_team_envy_2018_lightmode.png",
           "score": 0,
           "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T14:00:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": null,
+      "streamLang": null,
+      "teams": [
+        {
+          "name": "fnatic",
+          "rank": 22,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
+          "score": 0,
+          "ua": [
+            "fear",
+            "Jambo",
+            "jackasmo",
+            "cairne",
+            "mazay"
+          ]
+        },
+        {
+          "name": "magic",
+          "rank": 32,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png",
+          "score": 0,
+          "ua": [
+            "sFade8"
+          ]
         }
       ]
     }
