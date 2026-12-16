@@ -1,0 +1,87 @@
+// usage: PANDASCORE_TOKEN=... node matches.mjs <path to VRS repo clone>
+import { readFileSync, readdirSync, writeFileSync } from 'node:fs'
+
+const TZ = 'Europe/Kyiv'
+const day = d => new Date(d).toLocaleDateString('sv', { timeZone: TZ })
+const norm = s => s.trim().toLowerCase()
+
+function loadVrs(dir) {
+  const files = readdirSync(`${dir}/live`, { recursive: true })
+    .filter(f => /standings_global_[\d_]+\.md$/.test(f))
+    .sort((a, b) => a.split('/').pop().localeCompare(b.split('/').pop()))
+  const rows = readFileSync(`${dir}/live/${files.at(-1)}`, 'utf8').split('\n')
+    .map(l => l.split('|').map(c => c.trim()))
+    .filter(c => /^\d+$/.test(c[1]) && c[4])
+    .map(c => ({ rank: +c[1], roster: c[4].split(',').map(norm) }))
+  if (!rows.length) throw new Error('VRS: no rows parsed, format changed?')
+  return rows
+}
+
+async function get(path, params) {
+  const out = []
+  for (let page = 1; ; page++) {
+    const q = new URLSearchParams({ ...params, per_page: 100, page })
+    const r = await fetch(`https://api.pandascore.co${path}?${q}`, {
+      headers: { Authorization: `Bearer ${process.env.PANDASCORE_TOKEN}` },
+      signal: AbortSignal.timeout(20_000),
+    })
+    if (!r.ok) throw new Error(`PandaScore ${path}: ${r.status} ${await r.text()}`)
+    const items = await r.json()
+    out.push(...items)
+    if (items.length < 100) return out
+  }
+}
+
+const now = new Date()
+const raw = await get('/csgo/matches', {
+  'range[begin_at]': [new Date(+now - 864e5), new Date(+now + 7 * 864e5)]
+    .map(d => d.toISOString()).join(','),
+  sort: 'begin_at',
+})
+const upcoming = raw.filter(m => m.begin_at
+  && !['canceled', 'postponed'].includes(m.status)
+  && day(m.begin_at) >= day(now))
+
+const ids = [...new Set(upcoming.flatMap(m => m.opponents.map(o => o.opponent.id)))]
+const vrs = loadVrs(process.argv[2])
+const teams = new Map()
+for (let i = 0; i < ids.length; i += 100) {
+  for (const t of await get('/csgo/teams', { 'filter[id]': ids.slice(i, i + 100).join(',') })) {
+    const active = (t.players ?? []).filter(p => p.active !== false)
+    const nicks = new Set(active.map(p => norm(p.name)))
+    // Match by roster, not by name: "Inner Circle Esports" is "Inner Circle" in VRS.
+    const hit = vrs
+      .map(v => ({ ...v, n: v.roster.filter(x => nicks.has(x)).length }))
+      .filter(v => v.n >= 3).sort((a, b) => b.n - a.n)[0]
+    const five = hit && active.length > 5 ? active.filter(p => hit.roster.includes(norm(p.name))) : active
+    teams.set(t.id, { rank: hit?.rank ?? null, ua: five.filter(p => p.nationality === 'UA').map(p => p.name) })
+  }
+}
+
+let matches = upcoming
+  .filter(m => m.opponents.some(o => teams.get(o.opponent.id)?.ua.length))
+  .map(m => ({
+    at: m.begin_at,
+    status: m.status,
+    bo: m.number_of_games,
+    event: m.league?.name ?? null,
+    stream: (m.streams_list?.find(s => s.main) ?? m.streams_list?.[0])?.raw_url ?? null,
+    teams: m.opponents
+      .map(o => ({
+        name: o.opponent.name,
+        rank: teams.get(o.opponent.id)?.rank ?? null,
+        logo: o.opponent.image_url ?? null,
+        score: m.results?.find(r => r.team_id === o.opponent.id)?.score ?? null,
+        ua: teams.get(o.opponent.id)?.ua ?? [],
+      }))
+      .sort((a, b) => (a.rank ?? Infinity) - (b.rank ?? Infinity)),
+  }))
+
+// Today's matches, or the nearest day that has any.
+const target = matches.map(m => day(m.at)).sort()[0] ?? null
+const best = m => m.teams[0]?.rank ?? 1e9
+matches = matches.filter(m => day(m.at) === target)
+  .sort((a, b) => best(a) - best(b) || a.at.localeCompare(b.at))
+
+writeFileSync('today.json', JSON.stringify({ day: target, matches }, null, 2) + '\n')
+console.log(`${target}: ${matches.length} matches`)

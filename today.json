@@ -1,0 +1,817 @@
+{
+  "day": "2026-12-16",
+  "matches": [
+    {
+      "at": "2026-12-16T14:00:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://www.twitch.tv/watchfulTVc",
+      "teams": [
+        {
+          "name": "fnatic",
+          "rank": 22,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
+          "score": 0,
+          "ua": [
+            "fear",
+            "Jambo",
+            "jackasmo",
+            "cairne",
+            "mazay"
+          ]
+        },
+        {
+          "name": "Metizport",
+          "rank": 55,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/129440/900px_metizport_2025_allmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T15:30:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://kick.com/draculancs",
+      "teams": [
+        {
+          "name": "B8",
+          "rank": 23,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/129381/b8_lightmode.png",
+          "score": 0,
+          "ua": [
+            "alex666",
+            "npl",
+            "kensizor",
+            "esenthial",
+            "s1zzi"
+          ]
+        },
+        {
+          "name": "Hype Tech",
+          "rank": 70,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/139603/600px_hype_tech_lightmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T12:00:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://www.twitch.tv/krl_stream",
+      "teams": [
+        {
+          "name": "Heroic",
+          "rank": 24,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3246/680px_heroic_2023_allmode.png",
+          "score": 0,
+          "ua": []
+        },
+        {
+          "name": "PURE",
+          "rank": 72,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138419/750px_pure_allmode.png",
+          "score": 0,
+          "ua": [
+            "Polbandana"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T15:30:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://kick.com/draculancs",
+      "teams": [
+        {
+          "name": "Eternal Fire",
+          "rank": 26,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/129413/800px_eternal_fire_2023_allmode.png",
+          "score": 0,
+          "ua": [
+            "Kvem"
+          ]
+        },
+        {
+          "name": "STATE",
+          "rank": 75,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137861/600px_wopa_esport_2026_lightmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T14:00:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://kick.com/eslcs",
+      "teams": [
+        {
+          "name": "magic",
+          "rank": 32,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png",
+          "score": 0,
+          "ua": [
+            "sFade8"
+          ]
+        },
+        {
+          "name": "Team Nemesis",
+          "rank": 46,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137289/190px_team_nem_darkmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T12:00:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://www.twitch.tv/nightkkid",
+      "teams": [
+        {
+          "name": "Inner Circle Esports",
+          "rank": 45,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png",
+          "score": 0,
+          "ua": [
+            "cptkurtka023",
+            "headtr1ck",
+            "zeRRoFIX",
+            "Dawy",
+            "onic"
+          ]
+        },
+        {
+          "name": "ILLYRIANS",
+          "rank": 123,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/130980/illyrians_2023_allmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T12:00:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://www.twitch.tv/streamcast_cs_2",
+      "teams": [
+        {
+          "name": "WBT",
+          "rank": 67,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138841/r600iz_p.png",
+          "score": 0,
+          "ua": [
+            "Psycho",
+            "s4ltovsk1yy",
+            "DemQQ",
+            "Smash",
+            "tyr1k-"
+          ]
+        },
+        {
+          "name": "Aimclub Academy",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/139735/146px_aimclub__europe__allmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T16:00:00Z",
+      "status": "not_started",
+      "bo": 1,
+      "event": "Roman Imperium Cup",
+      "stream": "https://www.twitch.tv/roman",
+      "teams": [
+        {
+          "name": "Rebels Gaming",
+          "rank": 69,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/134251/800px_rebels_gaming_2021_allmode.png",
+          "score": 0,
+          "ua": []
+        },
+        {
+          "name": "BIG Academy",
+          "rank": 311,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/126694/big.png",
+          "score": 0,
+          "ua": [
+            "D0nii"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T15:30:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://www.twitch.tv/streamcast_cs_2",
+      "teams": [
+        {
+          "name": "Infinite",
+          "rank": 81,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/127976/t70715.png",
+          "score": 0,
+          "ua": []
+        },
+        {
+          "name": "Monte",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/131441/633px_monte_2022_allmode.png",
+          "score": 0,
+          "ua": [
+            "sdy",
+            "st0m4k"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T14:00:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://kick.com/analyticvictor",
+      "teams": [
+        {
+          "name": "Inner Circle Academy",
+          "rank": 86,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138101/192px_inner_circle_esports_lightmode.png",
+          "score": 0,
+          "ua": [
+            "3ippoch",
+            "NaYz",
+            "n0rths",
+            "L1seYoung",
+            "tamefear"
+          ]
+        },
+        {
+          "name": "WBT Academy",
+          "rank": 92,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138976/628px_white_bit_academy_allmode.png",
+          "score": 0,
+          "ua": [
+            "fl1peR",
+            "marat2k",
+            "kL1o",
+            "tired73",
+            "NxStep"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T10:28:23Z",
+      "status": "finished",
+      "bo": 1,
+      "event": "Roman Imperium Cup",
+      "stream": "https://www.twitch.tv/lzrcats",
+      "teams": [
+        {
+          "name": "Lazer Cats",
+          "rank": 90,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/132426/178px_lazer_cats_allmode.png",
+          "score": 1,
+          "ua": [
+            "nikitea",
+            "kiy0o",
+            "Magic",
+            "tripex17"
+          ]
+        },
+        {
+          "name": "REVENIX",
+          "rank": 293,
+          "logo": null,
+          "score": 0,
+          "ua": [
+            "f0rtuna",
+            "petroWUR",
+            "sickaf",
+            "decaun"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T11:45:00Z",
+      "status": "not_started",
+      "bo": 1,
+      "event": "Roman Imperium Cup",
+      "stream": "https://www.twitch.tv/lzrcats",
+      "teams": [
+        {
+          "name": "Lazer Cats",
+          "rank": 90,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/132426/178px_lazer_cats_allmode.png",
+          "score": 0,
+          "ua": [
+            "nikitea",
+            "kiy0o",
+            "Magic",
+            "tripex17"
+          ]
+        },
+        {
+          "name": "ASTRAL",
+          "rank": 111,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137440/265px_astral_esports_lightmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T12:15:00Z",
+      "status": "not_started",
+      "bo": 1,
+      "event": "Roman Imperium Cup",
+      "stream": "https://www.twitch.tv/lzrcats",
+      "teams": [
+        {
+          "name": "Lazer Cats",
+          "rank": 90,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/132426/178px_lazer_cats_allmode.png",
+          "score": 0,
+          "ua": [
+            "nikitea",
+            "kiy0o",
+            "Magic",
+            "tripex17"
+          ]
+        },
+        {
+          "name": "NEXT",
+          "rank": null,
+          "logo": null,
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T13:30:00Z",
+      "status": "not_started",
+      "bo": 1,
+      "event": "Roman Imperium Cup",
+      "stream": "https://www.twitch.tv/lzrcats",
+      "teams": [
+        {
+          "name": "Lazer Cats",
+          "rank": 90,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/132426/178px_lazer_cats_allmode.png",
+          "score": 0,
+          "ua": [
+            "nikitea",
+            "kiy0o",
+            "Magic",
+            "tripex17"
+          ]
+        },
+        {
+          "name": "ZOTIX",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/133991/600px_zotix_lightmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T14:45:00Z",
+      "status": "not_started",
+      "bo": 1,
+      "event": "Roman Imperium Cup",
+      "stream": "https://www.twitch.tv/lzrcats",
+      "teams": [
+        {
+          "name": "Lazer Cats",
+          "rank": 90,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/132426/178px_lazer_cats_allmode.png",
+          "score": 0,
+          "ua": [
+            "nikitea",
+            "kiy0o",
+            "Magic",
+            "tripex17"
+          ]
+        },
+        {
+          "name": "WBT Academy",
+          "rank": 92,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138976/628px_white_bit_academy_allmode.png",
+          "score": 0,
+          "ua": [
+            "fl1peR",
+            "marat2k",
+            "kL1o",
+            "tired73",
+            "NxStep"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T10:21:44Z",
+      "status": "finished",
+      "bo": 1,
+      "event": "Roman Imperium Cup",
+      "stream": "https://kick.com/sv_theunknown",
+      "teams": [
+        {
+          "name": "WBT Academy",
+          "rank": 92,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138976/628px_white_bit_academy_allmode.png",
+          "score": 1,
+          "ua": [
+            "fl1peR",
+            "marat2k",
+            "kL1o",
+            "tired73",
+            "NxStep"
+          ]
+        },
+        {
+          "name": "NEXT",
+          "rank": null,
+          "logo": null,
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T11:30:00Z",
+      "status": "not_started",
+      "bo": 1,
+      "event": "Roman Imperium Cup",
+      "stream": "https://www.twitch.tv/roman",
+      "teams": [
+        {
+          "name": "WBT Academy",
+          "rank": 92,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138976/628px_white_bit_academy_allmode.png",
+          "score": 0,
+          "ua": [
+            "fl1peR",
+            "marat2k",
+            "kL1o",
+            "tired73",
+            "NxStep"
+          ]
+        },
+        {
+          "name": "ZOTIX",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/133991/600px_zotix_lightmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T12:15:00Z",
+      "status": "not_started",
+      "bo": 1,
+      "event": "Roman Imperium Cup",
+      "stream": "https://www.twitch.tv/roman",
+      "teams": [
+        {
+          "name": "WBT Academy",
+          "rank": 92,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138976/628px_white_bit_academy_allmode.png",
+          "score": 0,
+          "ua": [
+            "fl1peR",
+            "marat2k",
+            "kL1o",
+            "tired73",
+            "NxStep"
+          ]
+        },
+        {
+          "name": "ASTRAL",
+          "rank": 111,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137440/265px_astral_esports_lightmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T13:15:00Z",
+      "status": "not_started",
+      "bo": 1,
+      "event": "Roman Imperium Cup",
+      "stream": "https://www.twitch.tv/roman",
+      "teams": [
+        {
+          "name": "WBT Academy",
+          "rank": 92,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138976/628px_white_bit_academy_allmode.png",
+          "score": 0,
+          "ua": [
+            "fl1peR",
+            "marat2k",
+            "kL1o",
+            "tired73",
+            "NxStep"
+          ]
+        },
+        {
+          "name": "REVENIX",
+          "rank": 293,
+          "logo": null,
+          "score": 0,
+          "ua": [
+            "f0rtuna",
+            "petroWUR",
+            "sickaf",
+            "decaun"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T14:45:00Z",
+      "status": "not_started",
+      "bo": 1,
+      "event": "Roman Imperium Cup",
+      "stream": "https://www.twitch.tv/roman",
+      "teams": [
+        {
+          "name": "ASTRAL",
+          "rank": 111,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137440/265px_astral_esports_lightmode.png",
+          "score": 0,
+          "ua": []
+        },
+        {
+          "name": "REVENIX",
+          "rank": 293,
+          "logo": null,
+          "score": 0,
+          "ua": [
+            "f0rtuna",
+            "petroWUR",
+            "sickaf",
+            "decaun"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T18:30:00Z",
+      "status": "not_started",
+      "bo": 1,
+      "event": "Roman Imperium Cup",
+      "stream": "https://www.twitch.tv/tavarescs2",
+      "teams": [
+        {
+          "name": "FC Famalicão Esports",
+          "rank": 125,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137271/fc_famalicao.png",
+          "score": 0,
+          "ua": []
+        },
+        {
+          "name": "BIG Academy",
+          "rank": 311,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/126694/big.png",
+          "score": 0,
+          "ua": [
+            "D0nii"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T17:15:00Z",
+      "status": "not_started",
+      "bo": 1,
+      "event": "Roman Imperium Cup",
+      "stream": "https://www.twitch.tv/tavarescs2",
+      "teams": [
+        {
+          "name": "ABT Esports",
+          "rank": 170,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/131984/222px_abt_esports_allmode.png",
+          "score": 0,
+          "ua": []
+        },
+        {
+          "name": "BIG Academy",
+          "rank": 311,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/126694/big.png",
+          "score": 0,
+          "ua": [
+            "D0nii"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T02:08:44Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "NSTLGA League",
+      "stream": "https://www.twitch.tv/nstlga_gg_b",
+      "teams": [
+        {
+          "name": "Iowa Stormboar",
+          "rank": 176,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138716/iowa_stormboar_allmode.png",
+          "score": 2,
+          "ua": [
+            "H0NeST",
+            "Valter0k"
+          ]
+        },
+        {
+          "name": "Chicken Coop Esports",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/136064/136px_chicken_coop_esports_2024_allmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T11:30:00Z",
+      "status": "not_started",
+      "bo": 1,
+      "event": "Roman Imperium Cup",
+      "stream": "https://kick.com/gardemi",
+      "teams": [
+        {
+          "name": "REVENIX",
+          "rank": 293,
+          "logo": null,
+          "score": 0,
+          "ua": [
+            "f0rtuna",
+            "petroWUR",
+            "sickaf",
+            "decaun"
+          ]
+        },
+        {
+          "name": "NEXT",
+          "rank": null,
+          "logo": null,
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T12:15:00Z",
+      "status": "not_started",
+      "bo": 1,
+      "event": "Roman Imperium Cup",
+      "stream": "https://kick.com/gardemi",
+      "teams": [
+        {
+          "name": "REVENIX",
+          "rank": 293,
+          "logo": null,
+          "score": 0,
+          "ua": [
+            "f0rtuna",
+            "petroWUR",
+            "sickaf",
+            "decaun"
+          ]
+        },
+        {
+          "name": "ZOTIX",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/133991/600px_zotix_lightmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T19:45:00Z",
+      "status": "not_started",
+      "bo": 1,
+      "event": "Roman Imperium Cup",
+      "stream": "https://kick.com/cryck",
+      "teams": [
+        {
+          "name": "BIG Academy",
+          "rank": 311,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/126694/big.png",
+          "score": 0,
+          "ua": [
+            "D0nii"
+          ]
+        },
+        {
+          "name": "SemperFi Esports",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/135428/139px_semper_fi_esports_allmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T09:09:23Z",
+      "status": "running",
+      "bo": 3,
+      "event": "United21",
+      "stream": "https://kick.com/united21_en",
+      "teams": [
+        {
+          "name": "XPANDA",
+          "rank": null,
+          "logo": null,
+          "score": 0,
+          "ua": []
+        },
+        {
+          "name": "Passion Academy",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138281/687px_passion_ua_academy_2025_darkmode.png",
+          "score": 1,
+          "ua": [
+            "Spolo777",
+            "Fintik",
+            "Hammer"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T18:30:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "ESEA",
+      "stream": null,
+      "teams": [
+        {
+          "name": "ex-NoScope eSports",
+          "rank": null,
+          "logo": null,
+          "score": 0,
+          "ua": []
+        },
+        {
+          "name": "against All authority",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137790/600px_against_all_authority_allmode.png",
+          "score": 0,
+          "ua": [
+            "g0at33d"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-16T18:30:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "ESEA",
+      "stream": null,
+      "teams": [
+        {
+          "name": "DEFEATERS",
+          "rank": null,
+          "logo": null,
+          "score": 0,
+          "ua": []
+        },
+        {
+          "name": "Fever Squad",
+          "rank": null,
+          "logo": null,
+          "score": 0,
+          "ua": [
+            "deathsoul666",
+            "speedy3k"
+          ]
+        }
+      ]
+    }
+  ]
+}
