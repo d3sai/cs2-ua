@@ -1,0 +1,1227 @@
+{
+  "from": "2026-12-09",
+  "to": "2026-12-15",
+  "matches": [
+    {
+      "at": "2026-12-15T19:12:09Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESEA",
+      "stream": null,
+      "teams": [
+        {
+          "name": "Fever Squad",
+          "rank": null,
+          "logo": null,
+          "score": 2,
+          "ua": [
+            "deathsoul666",
+            "speedy3k"
+          ]
+        },
+        {
+          "name": "WHYNOT",
+          "rank": null,
+          "logo": null,
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T18:43:21Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESEA",
+      "stream": "https://www.twitch.tv/misterhenrybatt",
+      "teams": [
+        {
+          "name": "against All authority",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137790/600px_against_all_authority_allmode.png",
+          "score": 2,
+          "ua": [
+            "g0at33d"
+          ]
+        },
+        {
+          "name": " ISTe",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/139765/602px_is_tesport_allmode.png",
+          "score": 0,
+          "ua": [
+            "VaLaF",
+            "1sagi",
+            "tw3ntyq",
+            "Droni",
+            "Manocivnyk"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T18:14:27Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://kick.com/eslcs",
+      "teams": [
+        {
+          "name": "WBT Academy",
+          "rank": 92,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138976/628px_white_bit_academy_allmode.png",
+          "score": 2,
+          "ua": [
+            "fl1peR",
+            "marat2k",
+            "kL1o",
+            "tired73",
+            "NxStep"
+          ]
+        },
+        {
+          "name": "XMETA",
+          "rank": 103,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/139443/600px_xmeta_lightmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T18:07:04Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://kick.com/luddiie",
+      "teams": [
+        {
+          "name": "BASEMENT BOYS",
+          "rank": 85,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/136516/285px_basement_boys_lightmode.png",
+          "score": 1,
+          "ua": [
+            "OWNER",
+            "kr1vda",
+            "Tr0ublE",
+            "Maggent"
+          ]
+        },
+        {
+          "name": "Sökerorg",
+          "rank": null,
+          "logo": null,
+          "score": 2,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T18:04:38Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://www.twitch.tv/flubytv",
+      "teams": [
+        {
+          "name": "Inner Circle Academy",
+          "rank": 86,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138101/192px_inner_circle_esports_lightmode.png",
+          "score": 2,
+          "ua": [
+            "3ippoch",
+            "NaYz",
+            "n0rths",
+            "L1seYoung",
+            "tamefear"
+          ]
+        },
+        {
+          "name": "Fire Flux Esports",
+          "rank": 138,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/135474/190px_fire_flux_esports_allmode.png",
+          "score": 1,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T17:00:45Z",
+      "status": "finished",
+      "bo": 1,
+      "event": "DraculaN",
+      "stream": "https://kick.com/draculancs",
+      "teams": [
+        {
+          "name": "BBL",
+          "rank": 42,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/139180/750px_bbl_esports_2022_lightmode.png",
+          "score": 1,
+          "ua": []
+        },
+        {
+          "name": "WBT",
+          "rank": 67,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138841/r600iz_p.png",
+          "score": 0,
+          "ua": [
+            "Psycho",
+            "s4ltovsk1yy",
+            "DemQQ",
+            "Smash",
+            "tyr1k-"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T15:27:25Z",
+      "status": "finished",
+      "bo": 1,
+      "event": "DraculaN",
+      "stream": "https://kick.com/draculancs",
+      "teams": [
+        {
+          "name": "Infinite",
+          "rank": 81,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/127976/t70715.png",
+          "score": 0,
+          "ua": []
+        },
+        {
+          "name": "Monte",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/131441/633px_monte_2022_allmode.png",
+          "score": 1,
+          "ua": [
+            "sdy",
+            "st0m4k"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T13:31:42Z",
+      "status": "finished",
+      "bo": 1,
+      "event": "DraculaN",
+      "stream": "https://kick.com/draculancs",
+      "teams": [
+        {
+          "name": "WBT",
+          "rank": 67,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138841/r600iz_p.png",
+          "score": 1,
+          "ua": [
+            "Psycho",
+            "s4ltovsk1yy",
+            "DemQQ",
+            "Smash",
+            "tyr1k-"
+          ]
+        },
+        {
+          "name": "Aimclub Academy",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/139735/146px_aimclub__europe__allmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T11:46:18Z",
+      "status": "finished",
+      "bo": 1,
+      "event": "DraculaN",
+      "stream": "https://kick.com/draculancs",
+      "teams": [
+        {
+          "name": "Luminosity",
+          "rank": 30,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3228/LUMINOSITY.png",
+          "score": 1,
+          "ua": []
+        },
+        {
+          "name": "Monte",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/131441/633px_monte_2022_allmode.png",
+          "score": 0,
+          "ua": [
+            "sdy",
+            "st0m4k"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T11:38:56Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "European Pro League",
+      "stream": "https://kick.com/eplcs_en",
+      "teams": [
+        {
+          "name": "Nice Try",
+          "rank": 94,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/139200/65px_nice_try_cs_allmode.png",
+          "score": 2,
+          "ua": [
+            "Woro2k",
+            "fakerealityy",
+            "ta9z",
+            "ryuzak1"
+          ]
+        },
+        {
+          "name": "Drama eSports",
+          "rank": 153,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138146/800px_drama_esports_allmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-15T02:30:00Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "NSTLGA League",
+      "stream": null,
+      "teams": [
+        {
+          "name": "Iowa Stormboar",
+          "rank": 176,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138716/iowa_stormboar_allmode.png",
+          "score": 2,
+          "ua": [
+            "H0NeST",
+            "Valter0k"
+          ]
+        },
+        {
+          "name": "Sup",
+          "rank": null,
+          "logo": null,
+          "score": 1,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-14T18:50:57Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "Epicbet Open",
+      "stream": "https://www.twitch.tv/Epicbet1x2",
+      "teams": [
+        {
+          "name": "INFURITY Gaming",
+          "rank": 195,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/132795/800px_infurity_gaming_2025_lightmode.png",
+          "score": 2,
+          "ua": [
+            "rinji"
+          ]
+        },
+        {
+          "name": "KOMANDA",
+          "rank": null,
+          "logo": null,
+          "score": 1,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-14T18:43:12Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://kick.com/luddiie",
+      "teams": [
+        {
+          "name": "Team Nemesis",
+          "rank": 46,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137289/190px_team_nem_darkmode.png",
+          "score": 2,
+          "ua": []
+        },
+        {
+          "name": "Inner Circle Academy",
+          "rank": 86,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138101/192px_inner_circle_esports_lightmode.png",
+          "score": 0,
+          "ua": [
+            "3ippoch",
+            "NaYz",
+            "n0rths",
+            "L1seYoung",
+            "tamefear"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-14T18:12:32Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://www.twitch.tv/vanfantv",
+      "teams": [
+        {
+          "name": "Metizport",
+          "rank": 55,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/129440/900px_metizport_2025_allmode.png",
+          "score": 2,
+          "ua": []
+        },
+        {
+          "name": "BASEMENT BOYS",
+          "rank": 85,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/136516/285px_basement_boys_lightmode.png",
+          "score": 0,
+          "ua": [
+            "OWNER",
+            "kr1vda",
+            "Tr0ublE",
+            "Maggent"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-14T18:05:10Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://kick.com/dutchboycasts",
+      "teams": [
+        {
+          "name": "fnatic",
+          "rank": 22,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
+          "score": 2,
+          "ua": [
+            "fear",
+            "Jambo",
+            "jackasmo",
+            "cairne",
+            "mazay"
+          ]
+        },
+        {
+          "name": "WRAITH PCIFIC",
+          "rank": 97,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138660/wraith_pcific_allmode.png",
+          "score": 1,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-14T18:03:58Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://kick.com/eslcs",
+      "teams": [
+        {
+          "name": "magic",
+          "rank": 32,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png",
+          "score": 2,
+          "ua": [
+            "sFade8"
+          ]
+        },
+        {
+          "name": "WBT Academy",
+          "rank": 92,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138976/628px_white_bit_academy_allmode.png",
+          "score": 1,
+          "ua": [
+            "fl1peR",
+            "marat2k",
+            "kL1o",
+            "tired73",
+            "NxStep"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-14T16:21:08Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "Epicbet Open",
+      "stream": "https://www.twitch.tv/epicbet1x2",
+      "teams": [
+        {
+          "name": "INFURITY Gaming",
+          "rank": 195,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/132795/800px_infurity_gaming_2025_lightmode.png",
+          "score": 2,
+          "ua": [
+            "rinji"
+          ]
+        },
+        {
+          "name": "Þór",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/130152/197px_thor_logo.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-14T14:12:45Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://kick.com/mominpk",
+      "teams": [
+        {
+          "name": "WBT Academy",
+          "rank": 92,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138976/628px_white_bit_academy_allmode.png",
+          "score": 2,
+          "ua": [
+            "fl1peR",
+            "marat2k",
+            "kL1o",
+            "tired73",
+            "NxStep"
+          ]
+        },
+        {
+          "name": "Spectre Esports",
+          "rank": 122,
+          "logo": null,
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-14T14:10:36Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://www.twitch.tv/vanfantv",
+      "teams": [
+        {
+          "name": "BASEMENT BOYS",
+          "rank": 85,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/136516/285px_basement_boys_lightmode.png",
+          "score": 2,
+          "ua": [
+            "OWNER",
+            "kr1vda",
+            "Tr0ublE",
+            "Maggent"
+          ]
+        },
+        {
+          "name": "MOUZ NXT",
+          "rank": 135,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/129160/mou_zlogo_square.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-14T14:04:15Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://www.twitch.tv/breezbros",
+      "teams": [
+        {
+          "name": "magic",
+          "rank": 32,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png",
+          "score": 2,
+          "ua": [
+            "sFade8"
+          ]
+        },
+        {
+          "name": "Young TigeRES",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137581/734px_young_tige_res_allmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-14T14:04:14Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://www.twitch.tv/eslcs",
+      "teams": [
+        {
+          "name": "fnatic",
+          "rank": 22,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
+          "score": 2,
+          "ua": [
+            "fear",
+            "Jambo",
+            "jackasmo",
+            "cairne",
+            "mazay"
+          ]
+        },
+        {
+          "name": "VELQOR",
+          "rank": null,
+          "logo": null,
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-14T11:33:56Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "European Pro League",
+      "stream": "https://kick.com/eplcs_en",
+      "teams": [
+        {
+          "name": "NAVI Junior",
+          "rank": 82,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/126491/630px_na_vi_jr.png",
+          "score": 2,
+          "ua": [
+            "kodak",
+            "r3kv1em"
+          ]
+        },
+        {
+          "name": "Prestige",
+          "rank": 143,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/136846/get_team_logos.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-13T23:30:00Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "NSTLGA League",
+      "stream": null,
+      "teams": [
+        {
+          "name": "Villainous",
+          "rank": 310,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/129240/227px_villainous__american_organization__allmode.png",
+          "score": 2,
+          "ua": []
+        },
+        {
+          "name": "REDCORE",
+          "rank": null,
+          "logo": null,
+          "score": 0,
+          "ua": [
+            "Kennid",
+            "Epitaph"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-13T23:30:00Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "NSTLGA League",
+      "stream": null,
+      "teams": [
+        {
+          "name": "Without a Roof",
+          "rank": 100,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/139158/600px_without_a_roof_lightmode.png",
+          "score": 2,
+          "ua": []
+        },
+        {
+          "name": "Feistein",
+          "rank": 260,
+          "logo": null,
+          "score": 0,
+          "ua": [
+            "malfik",
+            "AEROj"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-13T10:54:07Z",
+      "status": "finished",
+      "bo": 5,
+      "event": "PGL Major",
+      "stream": "https://www.twitch.tv/PGL",
+      "teams": [
+        {
+          "name": "FURIA",
+          "rank": 2,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/124530/8297.png",
+          "score": 3,
+          "ua": []
+        },
+        {
+          "name": "Natus Vincere",
+          "rank": 7,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3216/1022px_natus_vincere_2021_lightmode.png",
+          "score": 1,
+          "ua": [
+            "b1t",
+            "w0nderful"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-13T06:31:20Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "PGL Major",
+      "stream": "https://www.twitch.tv/PGL",
+      "teams": [
+        {
+          "name": "G2",
+          "rank": 11,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3210/5995.png",
+          "score": 2,
+          "ua": [
+            "r1nkle"
+          ]
+        },
+        {
+          "name": "THE ONE",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/139563/456px_the_one_lightmode.png",
+          "score": 1,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-12T18:09:55Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "DACH CS Masters",
+      "stream": "https://www.twitch.tv/dachcs",
+      "teams": [
+        {
+          "name": "BIG Academy",
+          "rank": 311,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/126694/big.png",
+          "score": 2,
+          "ua": [
+            "D0nii"
+          ]
+        },
+        {
+          "name": "Entropy",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/128258/800px_entropy_gaming_2020_lightmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-12T11:55:57Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "United21",
+      "stream": "https://kick.com/united21_en",
+      "teams": [
+        {
+          "name": "Passion Academy",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138281/687px_passion_ua_academy_2025_darkmode.png",
+          "score": 2,
+          "ua": [
+            "Spolo777",
+            "Fintik",
+            "Hammer"
+          ]
+        },
+        {
+          "name": "OldMix",
+          "rank": null,
+          "logo": null,
+          "score": 1,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-12T09:11:46Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "European Pro League",
+      "stream": "https://kick.com/eplcs_en",
+      "teams": [
+        {
+          "name": "NAVI Junior",
+          "rank": 82,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/126491/630px_na_vi_jr.png",
+          "score": 2,
+          "ua": [
+            "kodak",
+            "r3kv1em"
+          ]
+        },
+        {
+          "name": "Spirit Academy Green",
+          "rank": 215,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137444/900px_team_spirit_academy_2021_logo.png",
+          "score": 0,
+          "ua": [
+            "d3nks"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-12T09:03:07Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "PGL Major",
+      "stream": "https://www.twitch.tv/PGL",
+      "teams": [
+        {
+          "name": "Natus Vincere",
+          "rank": 7,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3216/1022px_natus_vincere_2021_lightmode.png",
+          "score": 2,
+          "ua": [
+            "b1t",
+            "w0nderful"
+          ]
+        },
+        {
+          "name": "G2",
+          "rank": 11,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3210/5995.png",
+          "score": 0,
+          "ua": [
+            "r1nkle"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-11T18:01:39Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "DACH CS Masters",
+      "stream": "https://www.twitch.tv/dachcs",
+      "teams": [
+        {
+          "name": "BIG Academy",
+          "rank": 311,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/126694/big.png",
+          "score": 2,
+          "ua": [
+            "D0nii"
+          ]
+        },
+        {
+          "name": "Playing Ducks",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/129380/playing_ducks_2014_allmode_full.png",
+          "score": 1,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-11T16:20:07Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESEA",
+      "stream": "https://www.twitch.tv/dabrri",
+      "teams": [
+        {
+          "name": "B8 Academy",
+          "rank": 194,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137538/185px_b8_lightmode.png",
+          "score": 0,
+          "ua": [
+            "k1n",
+            "segukawa",
+            "sherman",
+            "r0se",
+            "oju"
+          ]
+        },
+        {
+          "name": "OLDBOYS PL",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137474/600px_oldboys_lightmode.png",
+          "score": 2,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-11T12:43:03Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "PGL Major",
+      "stream": "https://www.twitch.tv/PGL",
+      "teams": [
+        {
+          "name": "FURIA",
+          "rank": 2,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/124530/8297.png",
+          "score": 2,
+          "ua": []
+        },
+        {
+          "name": "Spirit",
+          "rank": 5,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/124523/153px_team_spirit_2022_lightmode.png",
+          "score": 1,
+          "ua": [
+            "zont1x"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-11T11:44:56Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "European Pro League",
+      "stream": "https://kick.com/eplcs_en",
+      "teams": [
+        {
+          "name": "Noir Verse",
+          "rank": 131,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138812/658px_noir_verse_allmode.png",
+          "score": 0,
+          "ua": [
+            "Naginat",
+            "kirxttu",
+            "xeNji",
+            "wh1temink"
+          ]
+        },
+        {
+          "name": "Glitch Agency",
+          "rank": 246,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/139332/621px_glitch_agency_lightmode.png",
+          "score": 2,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-11T10:33:52Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "DACH CS Masters",
+      "stream": "https://www.twitch.tv/dachcs",
+      "teams": [
+        {
+          "name": "BIG Academy",
+          "rank": 311,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/126694/big.png",
+          "score": 2,
+          "ua": [
+            "D0nii"
+          ]
+        },
+        {
+          "name": "BLUEJAYS.de",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/139187/600px_bluejays_2015_allmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-10T12:24:49Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "PGL Major",
+      "stream": "https://www.twitch.tv/PGL",
+      "teams": [
+        {
+          "name": "Natus Vincere",
+          "rank": 7,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3216/1022px_natus_vincere_2021_lightmode.png",
+          "score": 2,
+          "ua": [
+            "b1t",
+            "w0nderful"
+          ]
+        },
+        {
+          "name": "FUT Esports",
+          "rank": 10,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/136955/fut_esportslogo_square.png",
+          "score": 0,
+          "ua": [
+            "Dem0N"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-10T09:05:31Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "European Pro League",
+      "stream": "https://kick.com/eplcs_en",
+      "teams": [
+        {
+          "name": "Leo Team",
+          "rank": 108,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/133269/152px_l_g_2023_allmode.png",
+          "score": 1,
+          "ua": [
+            "Leen"
+          ]
+        },
+        {
+          "name": "Donstu Esports",
+          "rank": 152,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/135981/800px_donstu_esports_lightmode.png",
+          "score": 2,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-10T09:03:15Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "PGL Major",
+      "stream": "https://www.twitch.tv/PGL",
+      "teams": [
+        {
+          "name": "G2",
+          "rank": 11,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3210/5995.png",
+          "score": 2,
+          "ua": [
+            "r1nkle"
+          ]
+        },
+        {
+          "name": "NIP",
+          "rank": 14,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3218/600px_ninjas_in_pyjamas_2021_lightmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-10T09:00:17Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "CCT Europe",
+      "stream": "https://kick.com/cct_cs2",
+      "teams": [
+        {
+          "name": "Nice Try",
+          "rank": 94,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/139200/65px_nice_try_cs_allmode.png",
+          "score": 1,
+          "ua": [
+            "Woro2k",
+            "fakerealityy",
+            "ta9z",
+            "ryuzak1"
+          ]
+        },
+        {
+          "name": "Acend",
+          "rank": 96,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137546/800px_acend_allmode.png",
+          "score": 2,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-09T18:44:34Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "CCT Europe",
+      "stream": "https://kick.com/cct_cs2",
+      "teams": [
+        {
+          "name": "Butterfly",
+          "rank": 95,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138975/butterfly_ru_allmode.png",
+          "score": 2,
+          "ua": []
+        },
+        {
+          "name": "Leo Team",
+          "rank": 108,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/133269/152px_l_g_2023_allmode.png",
+          "score": 0,
+          "ua": [
+            "Leen"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-09T18:05:41Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://www.twitch.tv/eslcs",
+      "teams": [
+        {
+          "name": "magic",
+          "rank": 32,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png",
+          "score": 2,
+          "ua": [
+            "sFade8"
+          ]
+        },
+        {
+          "name": "Team Nemesis",
+          "rank": 46,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137289/190px_team_nem_darkmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-09T18:04:56Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://www.twitch.tv/flubytv",
+      "teams": [
+        {
+          "name": "33",
+          "rank": 77,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/139575/600px_t_pu_dca_tb_t_pu_orig_lightmode.png",
+          "score": 1,
+          "ua": []
+        },
+        {
+          "name": "WBT Academy",
+          "rank": 92,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138976/628px_white_bit_academy_allmode.png",
+          "score": 2,
+          "ua": [
+            "fl1peR",
+            "marat2k",
+            "kL1o",
+            "tired73",
+            "NxStep"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-09T14:12:15Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://www.twitch.tv/eslcs",
+      "teams": [
+        {
+          "name": "Team Nemesis",
+          "rank": 46,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137289/190px_team_nem_darkmode.png",
+          "score": 2,
+          "ua": []
+        },
+        {
+          "name": "WBT Academy",
+          "rank": 92,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138976/628px_white_bit_academy_allmode.png",
+          "score": 0,
+          "ua": [
+            "fl1peR",
+            "marat2k",
+            "kL1o",
+            "tired73",
+            "NxStep"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-09T14:04:05Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://www.twitch.tv/vanfantv",
+      "teams": [
+        {
+          "name": "magic",
+          "rank": 32,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png",
+          "score": 2,
+          "ua": [
+            "sFade8"
+          ]
+        },
+        {
+          "name": "33",
+          "rank": 77,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/139575/600px_t_pu_dca_tb_t_pu_orig_lightmode.png",
+          "score": 1,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-09T12:07:25Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "CCT Europe",
+      "stream": "https://kick.com/cct_cs2",
+      "teams": [
+        {
+          "name": "BASEMENT BOYS",
+          "rank": 85,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/136516/285px_basement_boys_lightmode.png",
+          "score": 1,
+          "ua": [
+            "OWNER",
+            "kr1vda",
+            "Tr0ublE",
+            "Maggent"
+          ]
+        },
+        {
+          "name": "ex-ASTRAL",
+          "rank": null,
+          "logo": null,
+          "score": 2,
+          "ua": []
+        }
+      ]
+    }
+  ]
+}

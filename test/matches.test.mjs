@@ -17,7 +17,7 @@ const table = rows => [
   ...rows.map(([rank, name, roster]) => `| ${rank} | 1000 | ${name} | ${roster} | [details](x.md) |`),
 ].join('\n')
 
-function run(scenario) {
+function run(scenario, file = 'today.json') {
   const dir = mkdtempSync(join(tmpdir(), 'cs2-ua-'))
   mkdirSync(join(dir, 'live/2025'), { recursive: true })
   mkdirSync(join(dir, 'live/2026'), { recursive: true })
@@ -37,7 +37,7 @@ function run(scenario) {
     env: { ...process.env, PANDASCORE_TOKEN: 'test', SCENARIO: scenario, FAKE_NOW: '2026-12-16T10:00:00Z' },
     stdio: 'pipe',
   })
-  return JSON.parse(readFileSync(join(dir, 'today.json'), 'utf8'))
+  return JSON.parse(readFileSync(join(dir, file), 'utf8'))
 }
 
 const names = j => j.matches.map(m => m.teams.map(t => t.name).join(' vs '))
@@ -50,7 +50,19 @@ test('today in Kyiv: UA five only, sorted by best VRS rank, unranked last', () =
     'B8 vs Hype Tech',
     'Rebels vs BIG Academy',
     'Infinite vs Monte',
+    'Infinite vs Monte',
     'Monte vs Foo',
+  ])
+  assert.equal(j.matches[3].status, 'finished')
+})
+
+test('results: finished UA matches of the last 7 Kyiv days, newest first, with scores', () => {
+  const j = run('today', 'results.json')
+  assert.equal(j.from, '2026-12-09')
+  assert.equal(j.to, '2026-12-15')
+  assert.deepEqual(j.matches.map(m => [m.at, m.teams.map(t => `${t.name} ${t.score}`).join(' : ')]), [
+    ['2026-12-15T20:00:00Z', 'B8 2 : Hype Tech 1'],
+    ['2026-12-09T08:00:00Z', 'fnatic 2 : Metizport 0'],
   ])
 })
 

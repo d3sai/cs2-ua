@@ -27,11 +27,11 @@ jobs:
         env:
           PANDASCORE_TOKEN: ${{ secrets.PANDASCORE_TOKEN }}
       - run: |
-          git add today.json
+          git add today.json results.json
           git diff --cached --quiet && exit 0
           git -c user.name=github-actions -c user.email=github-actions@users.noreply.github.com commit -qm "update matches"
           git push
-      - run: mkdir _site && cp index.html live.mjs today.json _site/
+      - run: mkdir _site && cp index.html live.mjs icon.svg apple-touch-icon.png today.json results.json _site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:

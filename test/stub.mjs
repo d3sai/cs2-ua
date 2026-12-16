@@ -21,8 +21,9 @@ const TEAMS = {
 }
 
 let mid = 0
-const m = (a, b, begin_at, status = 'not_started') => ({
-  id: ++mid, begin_at, status, number_of_games: 3, league: { name: 'L' }, results: [],
+const m = (a, b, begin_at, status = 'not_started', score = []) => ({
+  id: ++mid, begin_at, status, number_of_games: 3, league: { name: 'L' },
+  results: score.map((s, i) => ({ team_id: [a, b][i], score: s })),
   streams_list: [{ main: true, raw_url: 'https://twitch.tv/x' }],
   opponents: [a, b].map(id => ({ opponent: { id, name: TEAMS[id].name, image_url: null } })),
 })
@@ -37,7 +38,11 @@ const SCENARIOS = {
     m(1, 2, '2026-12-16T22:30:00Z'),
     m(2, 1, '2026-12-16T16:00:00Z', 'canceled'),
     m(9, 6, '2026-12-16T11:00:00Z'),
-    m(1, 4, '2026-12-15T20:00:00Z', 'finished'),
+    m(1, 4, '2026-12-15T20:00:00Z', 'finished', [2, 1]),
+    m(10, 9, '2026-12-16T08:00:00Z', 'finished', [2, 0]),
+    m(3, 2, '2026-12-09T08:00:00Z', 'finished', [0, 2]),
+    m(1, 3, '2026-12-08T12:00:00Z', 'finished', [2, 0]),
+    m(5, 6, '2026-12-14T12:00:00Z', 'finished', [2, 0]),
   ],
   nearest: [
     m(5, 6, '2026-12-16T13:00:00Z'),

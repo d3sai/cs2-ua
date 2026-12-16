@@ -34,15 +34,18 @@ async function get(path, params) {
 
 const now = new Date()
 const raw = await get('/csgo/matches', {
-  'range[begin_at]': [new Date(+now - 864e5), new Date(+now + 7 * 864e5)]
+  'range[begin_at]': [new Date(+now - 8 * 864e5), new Date(+now + 7 * 864e5)]
     .map(d => d.toISOString()).join(','),
   sort: 'begin_at',
 })
 const upcoming = raw.filter(m => m.begin_at
   && !['canceled', 'postponed'].includes(m.status)
   && day(m.begin_at) >= day(now))
+const weekAgo = day(+now - 7 * 864e5)
+const past = raw.filter(m => m.begin_at && m.status === 'finished'
+  && day(m.begin_at) < day(now) && day(m.begin_at) >= weekAgo)
 
-const ids = [...new Set(upcoming.flatMap(m => m.opponents.map(o => o.opponent.id)))]
+const ids = [...new Set([...upcoming, ...past].flatMap(m => m.opponents.map(o => o.opponent.id)))]
 const vrs = loadVrs(process.argv[2])
 const teams = new Map()
 for (let i = 0; i < ids.length; i += 100) {
@@ -58,7 +61,7 @@ for (let i = 0; i < ids.length; i += 100) {
   }
 }
 
-let matches = upcoming
+const withUa = list => list
   .filter(m => m.opponents.some(o => teams.get(o.opponent.id)?.ua.length))
   .map(m => ({
     at: m.begin_at,
@@ -76,6 +79,7 @@ let matches = upcoming
       }))
       .sort((a, b) => (a.rank ?? Infinity) - (b.rank ?? Infinity)),
   }))
+let matches = withUa(upcoming)
 
 // Today's matches, or the nearest day that has any.
 const target = matches.map(m => day(m.at)).sort()[0] ?? null
@@ -85,3 +89,7 @@ matches = matches.filter(m => day(m.at) === target)
 
 writeFileSync('today.json', JSON.stringify({ day: target, matches }, null, 2) + '\n')
 console.log(`${target}: ${matches.length} matches`)
+
+const results = withUa(past).sort((a, b) => b.at.localeCompare(a.at))
+writeFileSync('results.json', JSON.stringify({ from: weekAgo, to: day(+now - 864e5), matches: results }, null, 2) + '\n')
+console.log(`results ${weekAgo}..${day(+now - 864e5)}: ${results.length} matches`)

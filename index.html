@@ -4,18 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Українці в CS2</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 3 2'%3E%3Cpath fill='%230057b7' d='M0 0h3v1H0z'/%3E%3Cpath fill='%23ffd500' d='M0 1h3v1H0z'/%3E%3C/svg%3E">
+<title>Sovera · Українці в CS2</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#000000">
 <meta name="description" content="Сьогоднішні матчі CS2 команд з українськими гравцями, відсортовані за рейтингом Valve (VRS).">
 <style>
 :root {
   --bg: #f6f7f9; --card: #fff; --fg: #111827; --muted: #4b5563; --border: #e5e7eb;
-  --accent: #0057b7; --yellow: #ffd500; --live: #dc2626; --chip: #eef2f7;
+  --accent: #0057b7; --on-accent: #fff; --yellow: #ffd500; --live: #dc2626; --chip: #eef2f7;
   --radius: 12px;
 }
 @media (prefers-color-scheme: dark) {
   :root { --bg: #0b0f17; --card: #141a24; --fg: #f3f4f6; --muted: #a3acb9; --border: #263041;
-    --accent: #6aa8ff; --chip: #1c2431; }
+    --accent: #6aa8ff; --on-accent: #0b0f17; --chip: #1c2431; }
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg);
@@ -23,9 +25,15 @@ body { margin: 0; background: var(--bg); color: var(--fg);
 main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
 header { margin-bottom: 20px; }
 h1 { margin: 0; font-size: 1.75rem; line-height: 1.2; display: flex; align-items: center; gap: 10px; }
-.flag { width: 28px; height: 20px; border-radius: 3px; flex: none;
-  background: linear-gradient(var(--accent) 50%, var(--yellow) 50%); }
+.brand { width: 36px; height: 36px; flex: none; }
 #day { margin: 6px 0 0; color: var(--muted); }
+.tabs { display: flex; gap: 8px; margin-top: 14px; }
+.tabs a { min-height: 44px; display: inline-flex; align-items: center; padding: 0 14px; border-radius: 999px;
+  color: var(--muted); text-decoration: none; font-weight: 600; background: var(--chip); }
+.tabs a[aria-current="page"] { background: var(--accent); color: var(--on-accent); }
+.dayhead { margin: 12px 0 0; font-size: 1rem; color: var(--muted); font-weight: 600; }
+.dayhead:first-child { margin-top: 0; }
+.score.win { color: var(--accent); }
 #list { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
 .match { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; }
 .match.is-live { border-color: var(--live); }
@@ -54,11 +62,15 @@ footer a { color: inherit; }
 <body>
 <main>
   <header>
-    <h1><span class="flag" aria-hidden="true"></span>Українці в CS2</h1>
+    <h1><img class="brand" src="icon.svg" alt="" width="36" height="36">Українці в CS2</h1>
     <p id="day">Завантаження…</p>
+    <nav class="tabs" aria-label="Розділи">
+      <a href="#" data-view="today">Сьогодні</a>
+      <a href="#results" data-view="results">Результати тижня</a>
+    </nav>
   </header>
   <ol id="list" aria-live="polite"></ol>
-  <footer>Розклад: PandaScore, live: Cito API (затримка ~1 хв), рейтинг: Valve Regional Standings. <a href="today.json">JSON</a></footer>
+  <footer>Sovera · Розклад: PandaScore, live: Cito API (затримка ~1 хв), рейтинг: Valve Regional Standings. <a href="today.json">JSON</a> · <a href="results.json">Результати JSON</a></footer>
 </main>
 <script type="module">
 import { isDue, attachLive } from './live.mjs'
@@ -75,7 +87,7 @@ const el = (tag, cls, text) => {
 const STATUS = { running: 'Наживо', finished: 'Завершено' }
 const mapName = m => m ? m.replace(/^de_/, '').replace(/^./, c => c.toUpperCase()) : ''
 
-function team(t, score) {
+function team(t, score, win) {
   const row = el('div', 'team')
   if (t.logo) {
     const img = el('img', 'logo')
@@ -86,38 +98,58 @@ function team(t, score) {
   const name = el('div', 'name', t.name)
   name.append(el('span', 'rank', t.rank ? `#${t.rank}` : 'без рейтингу'))
   if (t.ua?.length) name.append(el('span', 'ua', `UA: ${t.ua.join(', ')}`))
-  row.append(name, el('span', 'score', score ?? ''))
+  row.append(name, el('span', win ? 'score win' : 'score', score ?? ''))
   return row
 }
 
-function render({ day, matches }, live) {
+const dateText = (day, opts = { weekday: 'long', day: 'numeric', month: 'long' }) =>
+  new Date(`${day}T12:00:00Z`).toLocaleDateString('uk', { timeZone: TZ, ...opts })
+
+function renderToday({ day, matches }, live) {
   const today = kyivDay(new Date())
-  const dayText = day && new Date(`${day}T12:00:00Z`).toLocaleDateString('uk', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long' })
   document.getElementById('day').textContent = !day ? 'Найближчим часом матчів немає'
-    : day === today ? `Сьогодні, ${dayText}` : `Найближчі матчі: ${dayText}`
-  document.getElementById('list').replaceChildren(...matches.map(m => {
-    const l = live.get(m)
-    const li = el('li', l ? 'match is-live' : 'match')
-    const top = el('div', 'top')
-    const time = el('time', 'time', new Date(m.at).toLocaleTimeString('uk', { timeZone: TZ, hour: '2-digit', minute: '2-digit' }))
-    time.dateTime = m.at
-    top.append(time)
-    if (l) {
-      if (l.map) top.append(el('span', 'map', `${mapName(l.map)} ${l.round[0] ?? 0}:${l.round[1] ?? 0}`))
-      top.append(el('span', 'status live', 'Наживо'))
-    } else if (m.status === 'finished') top.append(el('span', 'status', STATUS.finished))
-    li.append(top, ...m.teams.map((t, i) => team(t, l ? l.maps[i] : m.status === 'finished' ? t.score : null)))
-    const meta = el('div', 'meta')
-    meta.append(el('span', null, [m.event, m.bo && `BO${m.bo}`].filter(Boolean).join(' · ')))
-    if (/^https?:\/\//.test(m.stream ?? '')) {
-      const a = el('a', null, 'Дивитися')
-      Object.assign(a, { href: m.stream, target: '_blank', rel: 'noopener' })
-      a.setAttribute('aria-label', `Дивитися трансляцію: ${m.teams.map(t => t.name).join(' проти ')}`)
-      meta.append(a)
-    }
-    li.append(meta)
-    return li
-  }))
+    : day === today ? `Сьогодні, ${dateText(day)}` : `Найближчі матчі: ${dateText(day)}`
+  document.getElementById('list').replaceChildren(...matches.map(m => card(m, live.get(m))))
+}
+
+function renderResults({ from, to, matches }) {
+  const short = { day: 'numeric', month: 'long' }
+  document.getElementById('day').textContent = matches.length
+    ? `Результати за ${dateText(from, short)} – ${dateText(to, short)}` : 'За минулий тиждень матчів немає'
+  const items = []
+  let last
+  for (const m of matches) {
+    const d = kyivDay(new Date(m.at))
+    if (d !== last) items.push(el('li', 'dayhead', dateText(d)))
+    last = d
+    items.push(card(m))
+  }
+  document.getElementById('list').replaceChildren(...items)
+}
+
+function card(m, l) {
+  const li = el('li', l ? 'match is-live' : 'match')
+  const top = el('div', 'top')
+  const time = el('time', 'time', new Date(m.at).toLocaleTimeString('uk', { timeZone: TZ, hour: '2-digit', minute: '2-digit' }))
+  time.dateTime = m.at
+  top.append(time)
+  if (l) {
+    if (l.map) top.append(el('span', 'map', `${mapName(l.map)} ${l.round[0] ?? 0}:${l.round[1] ?? 0}`))
+    top.append(el('span', 'status live', 'Наживо'))
+  } else if (m.status === 'finished') top.append(el('span', 'status', STATUS.finished))
+  const done = !l && m.status === 'finished'
+  const other = i => m.teams[1 - i]?.score ?? -1
+  li.append(top, ...m.teams.map((t, i) => team(t, l ? l.maps[i] : done ? t.score : null, done && t.score > other(i))))
+  const meta = el('div', 'meta')
+  meta.append(el('span', null, [m.event, m.bo && `BO${m.bo}`].filter(Boolean).join(' · ')))
+  if (/^https?:\/\//.test(m.stream ?? '')) {
+    const a = el('a', null, 'Дивитися')
+    Object.assign(a, { href: m.stream, target: '_blank', rel: 'noopener' })
+    a.setAttribute('aria-label', `Дивитися трансляцію: ${m.teams.map(t => t.name).join(' проти ')}`)
+    meta.append(a)
+  }
+  li.append(meta)
+  return li
 }
 
 async function liveFor(data) {
@@ -130,20 +162,32 @@ async function liveFor(data) {
   }
 }
 
+let shown
 async function tick() {
   if (document.hidden) return
+  const view = location.hash === '#results' ? 'results' : 'today'
+  for (const a of document.querySelectorAll('.tabs a')) {
+    if (a.dataset.view === view) a.setAttribute('aria-current', 'page')
+    else a.removeAttribute('aria-current')
+  }
   try {
-    const r = await fetch('today.json', { cache: 'no-cache' })
+    const r = await fetch(`${view}.json`, { cache: 'no-cache' })
     if (!r.ok) throw new Error(r.status)
     const data = await r.json()
-    render(data, await liveFor(data))
+    if (view === 'results') renderResults(data)
+    else renderToday(data, await liveFor(data))
+    shown = view
   } catch {
-    if (!document.querySelector('.match')) document.getElementById('day').textContent = 'Не вдалося завантажити дані. Спробуйте пізніше.'
+    if (shown === view) return
+    shown = null
+    document.getElementById('list').replaceChildren()
+    document.getElementById('day').textContent = 'Не вдалося завантажити дані. Спробуйте пізніше.'
   }
 }
 tick()
 setInterval(tick, 60_000)
 document.addEventListener('visibilitychange', tick)
+addEventListener('hashchange', tick)
 </script>
 </body>
 </html>
