@@ -1,39 +1,7 @@
 {
-  "day": "2026-12-16",
-  "to": "2026-12-18",
+  "day": "2026-12-17",
+  "to": "2026-12-19",
   "matches": [
-    {
-      "at": "2026-12-16T19:00:45Z",
-      "status": "running",
-      "bo": 3,
-      "event": "DraculaN",
-      "stream": "https://www.twitch.tv/streamcast_cs",
-      "streamLang": "uk",
-      "teams": [
-        {
-          "name": "Inner Circle Esports",
-          "rank": 45,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png",
-          "score": 1,
-          "ua": [
-            "cptkurtka023",
-            "headtr1ck",
-            "zeRRoFIX",
-            "Dawy",
-            "onic"
-          ]
-        },
-        {
-          "name": "PURE",
-          "rank": 72,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/138419/750px_pure_allmode.png",
-          "score": 1,
-          "ua": [
-            "Polbandana"
-          ]
-        }
-      ]
-    },
     {
       "at": "2026-12-17T12:00:00Z",
       "status": "not_started",
@@ -121,6 +89,42 @@
           "score": 0,
           "ua": [
             "sFade8"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T19:00:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://kick.com/draculancs",
+      "streamLang": "en",
+      "teams": [
+        {
+          "name": "Inner Circle Esports",
+          "rank": 45,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png",
+          "score": 0,
+          "ua": [
+            "cptkurtka023",
+            "headtr1ck",
+            "zeRRoFIX",
+            "Dawy",
+            "onic"
+          ]
+        },
+        {
+          "name": "WBT",
+          "rank": 67,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138841/r600iz_p.png",
+          "score": 0,
+          "ua": [
+            "Psycho",
+            "s4ltovsk1yy",
+            "DemQQ",
+            "Smash",
+            "tyr1k-"
           ]
         }
       ]
