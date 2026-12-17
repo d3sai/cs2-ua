@@ -1,7 +1,223 @@
 {
-  "from": "2026-12-10",
-  "to": "2026-12-16",
+  "from": "2026-12-11",
+  "to": "2026-12-17",
   "matches": [
+    {
+      "at": "2026-12-17T19:14:44Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://kick.com/draculancsb",
+      "streamLang": "en",
+      "teams": [
+        {
+          "name": "B8",
+          "rank": 23,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/129381/b8_lightmode.png",
+          "score": 2,
+          "ua": [
+            "alex666",
+            "npl",
+            "kensizor",
+            "esenthial",
+            "s1zzi"
+          ]
+        },
+        {
+          "name": "Envy",
+          "rank": 37,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3222/600px_team_envy_2018_lightmode.png",
+          "score": 1,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T19:03:07Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://www.twitch.tv/streamcast_cs",
+      "streamLang": "uk",
+      "teams": [
+        {
+          "name": "Inner Circle Esports",
+          "rank": 45,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png",
+          "score": 2,
+          "ua": [
+            "cptkurtka023",
+            "headtr1ck",
+            "zeRRoFIX",
+            "Dawy",
+            "onic"
+          ]
+        },
+        {
+          "name": "WBT",
+          "rank": 67,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138841/r600iz_p.png",
+          "score": 0,
+          "ua": [
+            "Psycho",
+            "s4ltovsk1yy",
+            "DemQQ",
+            "Smash",
+            "tyr1k-"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T18:03:12Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://www.twitch.tv/eslcs",
+      "streamLang": "en",
+      "teams": [
+        {
+          "name": "fnatic",
+          "rank": 22,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
+          "score": 2,
+          "ua": [
+            "fear",
+            "Jambo",
+            "jackasmo",
+            "cairne",
+            "mazay"
+          ]
+        },
+        {
+          "name": "Sökerorg",
+          "rank": null,
+          "logo": null,
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T16:42:09Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://kick.com/draculancs",
+      "streamLang": "en",
+      "teams": [
+        {
+          "name": "Eternal Fire",
+          "rank": 26,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/129413/800px_eternal_fire_2023_allmode.png",
+          "score": 0,
+          "ua": [
+            "Kvem"
+          ]
+        },
+        {
+          "name": "Monte",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/131441/633px_monte_2022_allmode.png",
+          "score": 2,
+          "ua": [
+            "sdy",
+            "st0m4k"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T14:05:32Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "ESL Challenger League",
+      "stream": "https://www.twitch.tv/eslcs",
+      "streamLang": "en",
+      "teams": [
+        {
+          "name": "fnatic",
+          "rank": 22,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
+          "score": 1,
+          "ua": [
+            "fear",
+            "Jambo",
+            "jackasmo",
+            "cairne",
+            "mazay"
+          ]
+        },
+        {
+          "name": "magic",
+          "rank": 32,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png",
+          "score": 2,
+          "ua": [
+            "sFade8"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T12:35:34Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://kick.com/maj3r",
+      "streamLang": "tr",
+      "teams": [
+        {
+          "name": "Eternal Fire",
+          "rank": 26,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/129413/800px_eternal_fire_2023_allmode.png",
+          "score": 1,
+          "ua": [
+            "Kvem"
+          ]
+        },
+        {
+          "name": "Envy",
+          "rank": 37,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3222/600px_team_envy_2018_lightmode.png",
+          "score": 2,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-17T12:33:53Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://www.twitch.tv/streamcast_cs",
+      "streamLang": "uk",
+      "teams": [
+        {
+          "name": "B8",
+          "rank": 23,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/129381/b8_lightmode.png",
+          "score": 2,
+          "ua": [
+            "alex666",
+            "npl",
+            "kensizor",
+            "esenthial",
+            "s1zzi"
+          ]
+        },
+        {
+          "name": "Monte",
+          "rank": null,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/131441/633px_monte_2022_allmode.png",
+          "score": 1,
+          "ua": [
+            "sdy",
+            "st0m4k"
+          ]
+        }
+      ]
+    },
     {
       "at": "2026-12-16T19:00:45Z",
       "status": "finished",
@@ -399,61 +615,6 @@
           "ua": [
             "zont1x"
           ]
-        }
-      ]
-    },
-    {
-      "at": "2026-12-10T12:24:49Z",
-      "status": "finished",
-      "bo": 3,
-      "event": "PGL Major",
-      "stream": "https://www.twitch.tv/CS2_maincast",
-      "streamLang": "uk",
-      "teams": [
-        {
-          "name": "Natus Vincere",
-          "rank": 7,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/3216/1022px_natus_vincere_2021_lightmode.png",
-          "score": 2,
-          "ua": [
-            "b1t",
-            "w0nderful"
-          ]
-        },
-        {
-          "name": "FUT Esports",
-          "rank": 10,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/136955/fut_esportslogo_square.png",
-          "score": 0,
-          "ua": [
-            "Dem0N"
-          ]
-        }
-      ]
-    },
-    {
-      "at": "2026-12-10T09:03:15Z",
-      "status": "finished",
-      "bo": 3,
-      "event": "PGL Major",
-      "stream": "https://www.twitch.tv/CS2_maincast",
-      "streamLang": "uk",
-      "teams": [
-        {
-          "name": "G2",
-          "rank": 11,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/3210/5995.png",
-          "score": 2,
-          "ua": [
-            "r1nkle"
-          ]
-        },
-        {
-          "name": "NIP",
-          "rank": 14,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/3218/600px_ninjas_in_pyjamas_2021_lightmode.png",
-          "score": 0,
-          "ua": []
         }
       ]
     }
