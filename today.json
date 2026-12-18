@@ -43,8 +43,8 @@
       "status": "not_started",
       "bo": 5,
       "event": "ESL Challenger League",
-      "stream": null,
-      "streamLang": null,
+      "stream": "https://kick.com/eslcs",
+      "streamLang": "en",
       "teams": [
         {
           "name": "fnatic",
