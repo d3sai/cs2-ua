@@ -3,7 +3,39 @@
   "to": "2026-12-20",
   "matches": [
     {
-      "at": "2026-12-18T15:30:00Z",
+      "at": "2026-12-18T18:05:56Z",
+      "status": "running",
+      "bo": 5,
+      "event": "ESL Challenger League",
+      "stream": "https://www.twitch.tv/eslcs",
+      "streamLang": "en",
+      "teams": [
+        {
+          "name": "fnatic",
+          "rank": 22,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
+          "score": 1,
+          "ua": [
+            "fear",
+            "Jambo",
+            "jackasmo",
+            "cairne",
+            "mazay"
+          ]
+        },
+        {
+          "name": "magic",
+          "rank": 32,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png",
+          "score": 1,
+          "ua": [
+            "sFade8"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T12:00:00Z",
       "status": "not_started",
       "bo": 3,
       "event": "DraculaN",
@@ -22,6 +54,23 @@
             "esenthial",
             "s1zzi"
           ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T15:30:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://kick.com/draculancs",
+      "streamLang": "en",
+      "teams": [
+        {
+          "name": "Heroic",
+          "rank": 24,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3246/680px_heroic_2023_allmode.png",
+          "score": 0,
+          "ua": []
         },
         {
           "name": "Inner Circle Esports",
@@ -34,38 +83,6 @@
             "zeRRoFIX",
             "Dawy",
             "onic"
-          ]
-        }
-      ]
-    },
-    {
-      "at": "2026-12-18T18:00:00Z",
-      "status": "not_started",
-      "bo": 5,
-      "event": "ESL Challenger League",
-      "stream": "https://kick.com/eslcs",
-      "streamLang": "en",
-      "teams": [
-        {
-          "name": "fnatic",
-          "rank": 22,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
-          "score": 0,
-          "ua": [
-            "fear",
-            "Jambo",
-            "jackasmo",
-            "cairne",
-            "mazay"
-          ]
-        },
-        {
-          "name": "magic",
-          "rank": 32,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png",
-          "score": 0,
-          "ua": [
-            "sFade8"
           ]
         }
       ]
