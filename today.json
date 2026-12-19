@@ -3,38 +3,8 @@
   "to": "2026-12-21",
   "matches": [
     {
-      "at": "2026-12-19T15:30:00Z",
-      "status": "not_started",
-      "bo": 3,
-      "event": "DraculaN",
-      "stream": "https://kick.com/draculancs",
-      "streamLang": "en",
-      "teams": [
-        {
-          "name": "Heroic",
-          "rank": 24,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/3246/680px_heroic_2023_allmode.png",
-          "score": 0,
-          "ua": []
-        },
-        {
-          "name": "Inner Circle Esports",
-          "rank": 45,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png",
-          "score": 0,
-          "ua": [
-            "cptkurtka023",
-            "headtr1ck",
-            "zeRRoFIX",
-            "Dawy",
-            "onic"
-          ]
-        }
-      ]
-    },
-    {
-      "at": "2026-12-19T19:00:00Z",
-      "status": "not_started",
+      "at": "2026-12-19T19:02:25Z",
+      "status": "running",
       "bo": 3,
       "event": "DraculaN",
       "stream": "https://kick.com/draculancs",
@@ -64,6 +34,29 @@
             "DemQQ",
             "Smash",
             "tyr1k-"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-20T12:00:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://kick.com/draculancs",
+      "streamLang": "en",
+      "teams": [
+        {
+          "name": "Inner Circle Esports",
+          "rank": 45,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png",
+          "score": 0,
+          "ua": [
+            "cptkurtka023",
+            "headtr1ck",
+            "zeRRoFIX",
+            "Dawy",
+            "onic"
           ]
         }
       ]
