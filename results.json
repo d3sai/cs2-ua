@@ -1,7 +1,75 @@
 {
-  "from": "2026-12-11",
-  "to": "2026-12-17",
+  "from": "2026-12-12",
+  "to": "2026-12-18",
   "matches": [
+    {
+      "at": "2026-12-18T18:05:56Z",
+      "status": "finished",
+      "bo": 5,
+      "event": "ESL Challenger League",
+      "stream": "https://www.twitch.tv/eslcs",
+      "streamLang": "en",
+      "teams": [
+        {
+          "name": "fnatic",
+          "rank": 22,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
+          "score": 3,
+          "ua": [
+            "fear",
+            "Jambo",
+            "jackasmo",
+            "cairne",
+            "mazay"
+          ]
+        },
+        {
+          "name": "magic",
+          "rank": 32,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png",
+          "score": 1,
+          "ua": [
+            "sFade8"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-18T15:36:12Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://www.twitch.tv/streamcast_cs",
+      "streamLang": "uk",
+      "teams": [
+        {
+          "name": "B8",
+          "rank": 23,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/129381/b8_lightmode.png",
+          "score": 1,
+          "ua": [
+            "alex666",
+            "npl",
+            "kensizor",
+            "esenthial",
+            "s1zzi"
+          ]
+        },
+        {
+          "name": "Inner Circle Esports",
+          "rank": 45,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png",
+          "score": 2,
+          "ua": [
+            "cptkurtka023",
+            "headtr1ck",
+            "zeRRoFIX",
+            "Dawy",
+            "onic"
+          ]
+        }
+      ]
+    },
     {
       "at": "2026-12-17T19:14:44Z",
       "status": "finished",
@@ -588,32 +656,6 @@
           "score": 0,
           "ua": [
             "r1nkle"
-          ]
-        }
-      ]
-    },
-    {
-      "at": "2026-12-11T12:43:03Z",
-      "status": "finished",
-      "bo": 3,
-      "event": "PGL Major",
-      "stream": "https://www.youtube.com/watch?v=ZLq-nJe-rvM",
-      "streamLang": "uk",
-      "teams": [
-        {
-          "name": "FURIA",
-          "rank": 2,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/124530/8297.png",
-          "score": 2,
-          "ua": []
-        },
-        {
-          "name": "Spirit",
-          "rank": 5,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/124523/153px_team_spirit_2022_lightmode.png",
-          "score": 1,
-          "ua": [
-            "zont1x"
           ]
         }
       ]

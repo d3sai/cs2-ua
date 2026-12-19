@@ -1,39 +1,7 @@
 {
-  "day": "2026-12-18",
-  "to": "2026-12-20",
+  "day": "2026-12-19",
+  "to": "2026-12-21",
   "matches": [
-    {
-      "at": "2026-12-18T18:05:56Z",
-      "status": "running",
-      "bo": 5,
-      "event": "ESL Challenger League",
-      "stream": "https://www.twitch.tv/eslcs",
-      "streamLang": "en",
-      "teams": [
-        {
-          "name": "fnatic",
-          "rank": 22,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
-          "score": 1,
-          "ua": [
-            "fear",
-            "Jambo",
-            "jackasmo",
-            "cairne",
-            "mazay"
-          ]
-        },
-        {
-          "name": "magic",
-          "rank": 32,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png",
-          "score": 1,
-          "ua": [
-            "sFade8"
-          ]
-        }
-      ]
-    },
     {
       "at": "2026-12-19T12:00:00Z",
       "status": "not_started",
@@ -54,6 +22,13 @@
             "esenthial",
             "s1zzi"
           ]
+        },
+        {
+          "name": "HOTU",
+          "rank": 27,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/130569/148px_hotu_2022_lightmode.png",
+          "score": 0,
+          "ua": []
         }
       ]
     },
