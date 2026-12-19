@@ -3,36 +3,6 @@
   "to": "2026-12-21",
   "matches": [
     {
-      "at": "2026-12-19T12:00:00Z",
-      "status": "not_started",
-      "bo": 3,
-      "event": "DraculaN",
-      "stream": "https://www.twitch.tv/streamcast_cs",
-      "streamLang": "uk",
-      "teams": [
-        {
-          "name": "B8",
-          "rank": 23,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/129381/b8_lightmode.png",
-          "score": 0,
-          "ua": [
-            "alex666",
-            "npl",
-            "kensizor",
-            "esenthial",
-            "s1zzi"
-          ]
-        },
-        {
-          "name": "HOTU",
-          "rank": 27,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/130569/148px_hotu_2022_lightmode.png",
-          "score": 0,
-          "ua": []
-        }
-      ]
-    },
-    {
       "at": "2026-12-19T15:30:00Z",
       "status": "not_started",
       "bo": 3,
@@ -58,6 +28,42 @@
             "zeRRoFIX",
             "Dawy",
             "onic"
+          ]
+        }
+      ]
+    },
+    {
+      "at": "2026-12-19T19:00:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://kick.com/draculancs",
+      "streamLang": "en",
+      "teams": [
+        {
+          "name": "B8",
+          "rank": 23,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/129381/b8_lightmode.png",
+          "score": 0,
+          "ua": [
+            "alex666",
+            "npl",
+            "kensizor",
+            "esenthial",
+            "s1zzi"
+          ]
+        },
+        {
+          "name": "WBT",
+          "rank": 67,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/138841/r600iz_p.png",
+          "score": 0,
+          "ua": [
+            "Psycho",
+            "s4ltovsk1yy",
+            "DemQQ",
+            "Smash",
+            "tyr1k-"
           ]
         }
       ]
