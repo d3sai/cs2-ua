@@ -1,42 +1,5 @@
 {
-  "day": "2026-12-20",
-  "to": "2026-12-22",
-  "matches": [
-    {
-      "at": "2026-12-20T14:00:00Z",
-      "status": "not_started",
-      "bo": 3,
-      "event": "DraculaN",
-      "stream": "https://kick.com/draculancs",
-      "streamLang": "en",
-      "teams": [
-        {
-          "name": "B8",
-          "rank": 23,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/129381/b8_lightmode.png",
-          "score": 0,
-          "ua": [
-            "alex666",
-            "npl",
-            "kensizor",
-            "esenthial",
-            "s1zzi"
-          ]
-        },
-        {
-          "name": "Inner Circle Esports",
-          "rank": 45,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png",
-          "score": 0,
-          "ua": [
-            "cptkurtka023",
-            "headtr1ck",
-            "zeRRoFIX",
-            "Dawy",
-            "onic"
-          ]
-        }
-      ]
-    }
-  ]
+  "day": null,
+  "to": null,
+  "matches": []
 }
