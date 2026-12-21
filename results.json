@@ -1,7 +1,73 @@
 {
-  "from": "2026-12-13",
-  "to": "2026-12-19",
+  "from": "2026-12-14",
+  "to": "2026-12-20",
   "matches": [
+    {
+      "at": "2026-12-20T18:07:05Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://kick.com/draculancs",
+      "streamLang": "en",
+      "teams": [
+        {
+          "name": "B8",
+          "rank": 23,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/129381/b8_lightmode.png",
+          "score": 0,
+          "ua": [
+            "alex666",
+            "npl",
+            "kensizor",
+            "esenthial",
+            "s1zzi"
+          ]
+        },
+        {
+          "name": "Heroic",
+          "rank": 24,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3246/680px_heroic_2023_allmode.png",
+          "score": 2,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2026-12-20T14:02:09Z",
+      "status": "finished",
+      "bo": 3,
+      "event": "DraculaN",
+      "stream": "https://kick.com/draculancs",
+      "streamLang": "en",
+      "teams": [
+        {
+          "name": "B8",
+          "rank": 23,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/129381/b8_lightmode.png",
+          "score": 2,
+          "ua": [
+            "alex666",
+            "npl",
+            "kensizor",
+            "esenthial",
+            "s1zzi"
+          ]
+        },
+        {
+          "name": "Inner Circle Esports",
+          "rank": 45,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png",
+          "score": 1,
+          "ua": [
+            "cptkurtka023",
+            "headtr1ck",
+            "zeRRoFIX",
+            "Dawy",
+            "onic"
+          ]
+        }
+      ]
+    },
     {
       "at": "2026-12-19T19:02:25Z",
       "status": "finished",
@@ -670,59 +736,6 @@
           "rank": null,
           "logo": null,
           "score": 0,
-          "ua": []
-        }
-      ]
-    },
-    {
-      "at": "2026-12-13T10:54:07Z",
-      "status": "finished",
-      "bo": 5,
-      "event": "PGL Major",
-      "stream": "https://www.twitch.tv/PGL",
-      "streamLang": "en",
-      "teams": [
-        {
-          "name": "FURIA",
-          "rank": 2,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/124530/8297.png",
-          "score": 3,
-          "ua": []
-        },
-        {
-          "name": "Natus Vincere",
-          "rank": 7,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/3216/1022px_natus_vincere_2021_lightmode.png",
-          "score": 1,
-          "ua": [
-            "b1t",
-            "w0nderful"
-          ]
-        }
-      ]
-    },
-    {
-      "at": "2026-12-13T06:31:20Z",
-      "status": "finished",
-      "bo": 3,
-      "event": "PGL Major",
-      "stream": "https://www.twitch.tv/PGL",
-      "streamLang": "en",
-      "teams": [
-        {
-          "name": "G2",
-          "rank": 11,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/3210/5995.png",
-          "score": 2,
-          "ua": [
-            "r1nkle"
-          ]
-        },
-        {
-          "name": "THE ONE",
-          "rank": null,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/139563/456px_the_one_lightmode.png",
-          "score": 1,
           "ua": []
         }
       ]
