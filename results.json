@@ -1,6 +1,6 @@
 {
-  "from": "2026-12-14",
-  "to": "2026-12-20",
+  "from": "2026-12-15",
+  "to": "2026-12-21",
   "matches": [
     {
       "at": "2026-12-20T18:07:05Z",
@@ -617,124 +617,6 @@
           "name": "ILLYRIANS",
           "rank": 123,
           "logo": "https://cdn-api.pandascore.co/images/team/image/130980/illyrians_2023_allmode.png",
-          "score": 0,
-          "ua": []
-        }
-      ]
-    },
-    {
-      "at": "2026-12-14T18:05:10Z",
-      "status": "finished",
-      "bo": 3,
-      "event": "ESL Challenger League",
-      "stream": "https://kick.com/dutchboycasts",
-      "streamLang": "en",
-      "teams": [
-        {
-          "name": "fnatic",
-          "rank": 22,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
-          "score": 2,
-          "ua": [
-            "fear",
-            "Jambo",
-            "jackasmo",
-            "cairne",
-            "mazay"
-          ]
-        },
-        {
-          "name": "WRAITH PCIFIC",
-          "rank": 97,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/138660/wraith_pcific_allmode.png",
-          "score": 1,
-          "ua": []
-        }
-      ]
-    },
-    {
-      "at": "2026-12-14T18:03:58Z",
-      "status": "finished",
-      "bo": 3,
-      "event": "ESL Challenger League",
-      "stream": "https://kick.com/eslcs",
-      "streamLang": "en",
-      "teams": [
-        {
-          "name": "magic",
-          "rank": 32,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png",
-          "score": 2,
-          "ua": [
-            "sFade8"
-          ]
-        },
-        {
-          "name": "WBT Academy",
-          "rank": 92,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/138976/628px_white_bit_academy_allmode.png",
-          "score": 1,
-          "ua": [
-            "fl1peR",
-            "marat2k",
-            "kL1o",
-            "tired73",
-            "NxStep"
-          ]
-        }
-      ]
-    },
-    {
-      "at": "2026-12-14T14:04:15Z",
-      "status": "finished",
-      "bo": 3,
-      "event": "ESL Challenger League",
-      "stream": "https://www.twitch.tv/breezbros",
-      "streamLang": "ru",
-      "teams": [
-        {
-          "name": "magic",
-          "rank": 32,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png",
-          "score": 2,
-          "ua": [
-            "sFade8"
-          ]
-        },
-        {
-          "name": "Young TigeRES",
-          "rank": null,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/137581/734px_young_tige_res_allmode.png",
-          "score": 0,
-          "ua": []
-        }
-      ]
-    },
-    {
-      "at": "2026-12-14T14:04:14Z",
-      "status": "finished",
-      "bo": 3,
-      "event": "ESL Challenger League",
-      "stream": "https://www.twitch.tv/eslcs",
-      "streamLang": "en",
-      "teams": [
-        {
-          "name": "fnatic",
-          "rank": 22,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
-          "score": 2,
-          "ua": [
-            "fear",
-            "Jambo",
-            "jackasmo",
-            "cairne",
-            "mazay"
-          ]
-        },
-        {
-          "name": "VELQOR",
-          "rank": null,
-          "logo": null,
           "score": 0,
           "ua": []
         }
