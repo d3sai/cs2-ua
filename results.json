@@ -1,6 +1,6 @@
 {
-  "from": "2026-12-19",
-  "to": "2026-12-25",
+  "from": "2026-12-20",
+  "to": "2026-12-26",
   "matches": [
     {
       "at": "2026-12-20T18:07:05Z",
@@ -65,102 +65,6 @@
             "Dawy",
             "onic"
           ]
-        }
-      ]
-    },
-    {
-      "at": "2026-12-19T19:02:25Z",
-      "status": "finished",
-      "bo": 3,
-      "event": "DraculaN",
-      "stream": "https://kick.com/draculancs",
-      "streamLang": "en",
-      "teams": [
-        {
-          "name": "B8",
-          "rank": 23,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/129381/b8_lightmode.png",
-          "score": 2,
-          "ua": [
-            "alex666",
-            "npl",
-            "kensizor",
-            "esenthial",
-            "s1zzi"
-          ]
-        },
-        {
-          "name": "WBT",
-          "rank": 67,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/138841/r600iz_p.png",
-          "score": 0,
-          "ua": [
-            "Psycho",
-            "s4ltovsk1yy",
-            "DemQQ",
-            "Smash",
-            "tyr1k-"
-          ]
-        }
-      ]
-    },
-    {
-      "at": "2026-12-19T15:40:18Z",
-      "status": "finished",
-      "bo": 3,
-      "event": "DraculaN",
-      "stream": "https://kick.com/draculancs",
-      "streamLang": "en",
-      "teams": [
-        {
-          "name": "Heroic",
-          "rank": 24,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/3246/680px_heroic_2023_allmode.png",
-          "score": 2,
-          "ua": []
-        },
-        {
-          "name": "Inner Circle Esports",
-          "rank": 45,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png",
-          "score": 0,
-          "ua": [
-            "cptkurtka023",
-            "headtr1ck",
-            "zeRRoFIX",
-            "Dawy",
-            "onic"
-          ]
-        }
-      ]
-    },
-    {
-      "at": "2026-12-19T12:01:00Z",
-      "status": "finished",
-      "bo": 3,
-      "event": "DraculaN",
-      "stream": "https://www.twitch.tv/streamcast_cs",
-      "streamLang": "uk",
-      "teams": [
-        {
-          "name": "B8",
-          "rank": 23,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/129381/b8_lightmode.png",
-          "score": 2,
-          "ua": [
-            "alex666",
-            "npl",
-            "kensizor",
-            "esenthial",
-            "s1zzi"
-          ]
-        },
-        {
-          "name": "HOTU",
-          "rank": 27,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/130569/148px_hotu_2022_lightmode.png",
-          "score": 1,
-          "ua": []
         }
       ]
     }
