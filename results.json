@@ -1,6 +1,6 @@
 {
-  "from": "2026-12-18",
-  "to": "2026-12-24",
+  "from": "2026-12-19",
+  "to": "2026-12-25",
   "matches": [
     {
       "at": "2026-12-20T18:07:05Z",
@@ -161,74 +161,6 @@
           "logo": "https://cdn-api.pandascore.co/images/team/image/130569/148px_hotu_2022_lightmode.png",
           "score": 1,
           "ua": []
-        }
-      ]
-    },
-    {
-      "at": "2026-12-18T18:05:56Z",
-      "status": "finished",
-      "bo": 5,
-      "event": "ESL Challenger League",
-      "stream": "https://www.twitch.tv/eslcs",
-      "streamLang": "en",
-      "teams": [
-        {
-          "name": "fnatic",
-          "rank": 22,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
-          "score": 3,
-          "ua": [
-            "fear",
-            "Jambo",
-            "jackasmo",
-            "cairne",
-            "mazay"
-          ]
-        },
-        {
-          "name": "magic",
-          "rank": 32,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/137739/magic__russian_team__allmode.png",
-          "score": 1,
-          "ua": [
-            "sFade8"
-          ]
-        }
-      ]
-    },
-    {
-      "at": "2026-12-18T15:36:12Z",
-      "status": "finished",
-      "bo": 3,
-      "event": "DraculaN",
-      "stream": "https://www.twitch.tv/streamcast_cs",
-      "streamLang": "uk",
-      "teams": [
-        {
-          "name": "B8",
-          "rank": 23,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/129381/b8_lightmode.png",
-          "score": 1,
-          "ua": [
-            "alex666",
-            "npl",
-            "kensizor",
-            "esenthial",
-            "s1zzi"
-          ]
-        },
-        {
-          "name": "Inner Circle Esports",
-          "rank": 45,
-          "logo": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png",
-          "score": 2,
-          "ua": [
-            "cptkurtka023",
-            "headtr1ck",
-            "zeRRoFIX",
-            "Dawy",
-            "onic"
-          ]
         }
       ]
     }
