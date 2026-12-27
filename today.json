@@ -1,5 +1,66 @@
 {
-  "day": null,
-  "to": null,
-  "matches": []
+  "day": "2027-01-02",
+  "to": "2027-01-04",
+  "matches": [
+    {
+      "at": "2027-01-02T13:00:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "RES Showdown",
+      "stream": "https://kick.com/rlgcs",
+      "streamLang": "en",
+      "teams": [
+        {
+          "name": "Inner Circle Esports",
+          "rank": 45,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/136497/192px_inner_circle_esports_lightmode.png",
+          "score": 0,
+          "ua": [
+            "cptkurtka023",
+            "headtr1ck",
+            "zeRRoFIX",
+            "Dawy",
+            "onic"
+          ]
+        },
+        {
+          "name": "Movistar KOI",
+          "rank": 54,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/125785/movistar_ko_ilogo_square.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    },
+    {
+      "at": "2027-01-02T16:00:00Z",
+      "status": "not_started",
+      "bo": 3,
+      "event": "RES Showdown",
+      "stream": "https://kick.com/rlgcs",
+      "streamLang": "en",
+      "teams": [
+        {
+          "name": "fnatic",
+          "rank": 22,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/3217/1199px_fnatic_2020_allmode.png",
+          "score": 0,
+          "ua": [
+            "fear",
+            "Jambo",
+            "jackasmo",
+            "cairne",
+            "mazay"
+          ]
+        },
+        {
+          "name": "Johnny Speeds",
+          "rank": 112,
+          "logo": "https://cdn-api.pandascore.co/images/team/image/134188/190px_johnny_speeds_allmode.png",
+          "score": 0,
+          "ua": []
+        }
+      ]
+    }
+  ]
 }
